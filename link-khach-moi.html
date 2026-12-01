@@ -395,7 +395,8 @@
                 <div>
                   <label for="qr-layout-style" class="qr-field-label">1. Kiểu Thẻ Phụ QR:</label>
                   <select id="qr-layout-style" class="adm-select">
-                    <option value="square_qr" selected>🟦 Thẻ Vuông 6×6cm (12 thẻ/tờ A4 - Khuyên dùng)</option>
+                    <option value="square_qr_md" selected>🟦 Thẻ Vuông Gọn 4.8×4.8cm (20 thẻ/tờ A4 - Khuyên dùng)</option>
+                    <option value="square_qr">🟦 Thẻ Vuông 6×6cm (12 thẻ/tờ A4)</option>
                     <option value="square_qr_xl">🗺️ Thẻ Vuông + Bản Đồ 9×9cm (6 thẻ/tờ A4)</option>
                     <option value="square_qr_sm">🟦 Thẻ Vuông Tiết Kiệm 4.5×4.5cm (24 thẻ/tờ A4)</option>
                     <option value="pinterest_strip">🔖 Bookmark Dọc 3.1×9cm (18 dải/tờ A4)</option>
@@ -447,7 +448,7 @@
 
               <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:6px;">
                 <button type="button" id="btn-print-qr-sheet" class="btn-adm primary lg">
-                  🖨️ Xuất Tờ A4 Theo Đúng Cấu Hình Đang Xem (12 Thẻ Vuông 6×6cm / Tờ A4)
+                  🖨️ Xuất Tờ A4 Theo Đúng Cấu Hình Đang Xem (20 Thẻ Vuông 4.8×4.8cm / Tờ A4)
                 </button>
                 <button type="button" id="btn-download-qr-png" class="btn-adm lg" style="border-color:var(--adm-crimson); color:var(--adm-crimson);">
                   ⬇️ Tải Ảnh Lẻ (.PNG)
@@ -458,8 +459,10 @@
               <div style="margin-top:8px; padding:14px 16px; border-radius:10px; background:#f8f3ec; border:1.5px solid #9e2f42;">
                 <div style="display:flex; align-items:flex-start; gap:14px; flex-wrap:wrap;">
                   <img
-                    src="/assets/ban-do-riverside-palace-card.svg"
-                    onerror="this.onerror=null; this.src='./assets/ban-do-riverside-palace-card.svg';"
+                    id="map-back-preview-thumb"
+                    data-map-variant="compact"
+                    src="/assets/ban-do-riverside-palace-card-compact.svg"
+                    onerror="this.onerror=null; this.src='./assets/ban-do-riverside-palace-card-compact.svg';"
                     alt="Bản đồ Riverside Palace mặt sau"
                     style="width:88px; height:88px; object-fit:cover; border-radius:8px; border:1px solid #d9c3a3; background:#fbf7f2; flex-shrink:0;"
                   />
@@ -468,7 +471,7 @@
                       🗺️ In Mặt Sau: Bản Đồ Riverside Palace (Khớp Tọa Độ 100% Với Mặt QR)
                     </div>
                     <div id="map-back-sync-info" style="font-size:12.4px; color:#4f3737; line-height:1.5; margin-bottom:10px;">
-                      Đang khóa khớp lưới đối xứng tâm A4: <strong>12 Thẻ Vuông 6×6cm (3×4 ô · Lề 15mm / 28.5mm)</strong>. Phủ tràn nền kem + chừa vùng an toàn 3.5mm mỗi ô để máy in lệch 1-2mm cắt vẫn không phạm chữ.
+                      Đang khóa khớp lưới đối xứng tâm A4: <strong>20 Thẻ Vuông 4.8×4.8cm (4×5 ô · Lề 9mm / 28.5mm)</strong>. Phủ tràn nền kem + vùng an toàn <strong>2mm</strong> mỗi ô để máy in lệch 1-2mm cắt vẫn không phạm chữ. Đã tự bật bản đồ gọn chữ to riêng cho khổ nhỏ (vùng in 44×44mm, dễ đọc tên đường và lối vào Hẻm 360).
                     </div>
                     <div style="display:flex; flex-wrap:wrap; gap:8px;">
                       <button type="button" id="btn-print-map-back" class="btn-adm primary lg" style="background:#8e2b3a;">
@@ -500,7 +503,7 @@
                   </div>
                   <div>
                     <label for="slot-print-to" class="slot-label">Đến số</label>
-                    <input type="number" id="slot-print-to" class="adm-input" min="1" max="9999" value="12" />
+                    <input type="number" id="slot-print-to" class="adm-input" min="1" max="9999" value="20" />
                   </div>
                   <button type="button" id="btn-print-slots" class="btn-adm primary lg">
                     🖨️ Xuất Tờ A4 QR Đánh Số
@@ -517,17 +520,17 @@
                 </div>
                 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:8px;">
                   <span style="font-size:12px; color:#6d4c3d; font-weight:600;">Chọn nhanh số lượng:</span>
-                  <button type="button" class="btn-adm js-slot-quick-range" data-sheets="1" style="min-height:28px; padding:2px 8px; font-size:11.5px;">1 tờ A4 (12 chiếc)</button>
-                  <button type="button" class="btn-adm js-slot-quick-range" data-sheets="3" style="min-height:28px; padding:2px 8px; font-size:11.5px;">3 tờ A4 (36 chiếc)</button>
-                  <button type="button" class="btn-adm js-slot-quick-range" data-sheets="6" style="min-height:28px; padding:2px 8px; font-size:11.5px;">6 tờ A4 (72 chiếc)</button>
-                  <button type="button" class="btn-adm js-slot-quick-range" data-count="414" style="min-height:28px; padding:2px 8px; font-size:11.5px;">Toàn bộ (414 chiếc)</button>
+                  <button type="button" class="btn-adm js-slot-quick-range" data-sheets="1" style="min-height:28px; padding:2px 8px; font-size:11.5px;">1 tờ A4 (20 chiếc)</button>
+                  <button type="button" class="btn-adm js-slot-quick-range" data-sheets="3" style="min-height:28px; padding:2px 8px; font-size:11.5px;">3 tờ A4 (60 chiếc)</button>
+                  <button type="button" class="btn-adm js-slot-quick-range" data-sheets="6" style="min-height:28px; padding:2px 8px; font-size:11.5px;">6 tờ A4 (120 chiếc)</button>
+                  <button type="button" class="btn-adm js-slot-quick-range" data-count="414" style="min-height:28px; padding:2px 8px; font-size:11.5px;">Toàn bộ (414 chiếc · 21 tờ)</button>
                 </div>
               </div>
 
               <!-- KHỐI 2: DÀN TRANG A4 KẾT HỢP ĐỦ TỔNG SỐ LƯỢNG -->
               <div style="margin-top:8px; padding:14px 16px; border-radius:10px; background:#fbf6ee; border:1.5px solid var(--adm-crimson);">
                 <div id="qr-batch-title-sync" style="font-weight:700; font-size:14px; color:var(--adm-crimson); margin-bottom:5px;">
-                  ✨ In Gộp Đủ 414 Chiếc (35 Tờ A4): Ghép "Khách Đã Có Tên" + "QR Đánh Số"
+                  ✨ In Gộp Đủ 414 Chiếc (21 Tờ A4): Ghép "Khách Đã Có Tên" + "QR Đánh Số"
                 </div>
                 <div id="qr-batch-desc-sync" style="font-size:12.5px; color:var(--adm-muted); margin-bottom:10px; line-height:1.5;">
                   Điền danh sách khách <strong>đã có tên</strong> bên dưới và chọn tổng số lượng cần in. Hệ thống in các khách đã có tên trước, rồi tự động bù phần còn thiếu bằng Bookmark QR Đánh Số (<code>#01, #02...</code>) theo đúng khổ giấy đang chọn.
@@ -579,9 +582,9 @@
                       </div>
                     </div>
                     <div style="display:flex; flex-wrap:wrap; gap:5px;">
-                      <button type="button" class="btn-adm js-batch-total-preset" data-total="414" style="min-height:26px; padding:2px 8px; font-size:11px;">414 cái (35 tờ A4)</button>
-                      <button type="button" class="btn-adm js-batch-total-preset" data-total="408" style="min-height:26px; padding:2px 8px; font-size:11px;">408 cái (34 tờ A4)</button>
-                      <button type="button" class="btn-adm js-batch-total-preset" data-total="420" style="min-height:26px; padding:2px 8px; font-size:11px;">420 cái (35 tờ A4)</button>
+                      <button type="button" class="btn-adm js-batch-total-preset" data-total="414" style="min-height:26px; padding:2px 8px; font-size:11px;">414 cái (21 tờ A4)</button>
+                      <button type="button" class="btn-adm js-batch-total-preset" data-total="408" style="min-height:26px; padding:2px 8px; font-size:11px;">408 cái (21 tờ A4)</button>
+                      <button type="button" class="btn-adm js-batch-total-preset" data-total="420" style="min-height:26px; padding:2px 8px; font-size:11px;">420 cái (21 tờ A4)</button>
                     </div>
                     <div>
                       <label for="qr-batch-fill-mode" style="display:block; font-size:12px; font-weight:600; color:var(--adm-text); margin-bottom:4px;">
@@ -604,10 +607,10 @@
                   </div>
                 </div>
                 <div id="qr-batch-live-summary" style="margin-top:10px; padding:9px 12px; border-radius:8px; background:#f4ead8; border:1px solid #d9c3a3; font-size:12.6px; color:#5a2424; font-weight:600;">
-                  📊 Tổng cộng: 414 chiếc (35 tờ A4)
+                  📊 Tổng cộng: 414 chiếc (21 tờ A4)
                 </div>
                 <button type="button" id="btn-print-mixed-a4" class="btn-adm primary lg" style="margin-top:10px; min-height:44px; height:auto; width:100%; font-size:13.8px; padding:8px 14px;">
-                  🖨️ Xuất Đủ 414 Thẻ Ra 35 Tờ A4 (Khách Đã Có Tên + QR Đánh Số)
+                  🖨️ Xuất Đủ 414 Thẻ Ra 21 Tờ A4 (Khách Đã Có Tên + QR Đánh Số)
                 </button>
               </div>
             </div>

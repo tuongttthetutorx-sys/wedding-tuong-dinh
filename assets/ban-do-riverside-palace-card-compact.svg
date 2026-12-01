@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+  <defs>
+    <clipPath id="map-compact-frame-clip">
+      <rect x="14" y="126" width="972" height="860" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <!-- Warm Ivory Print Canvas -->
+  <rect x="0" y="0" width="1000" height="1000" fill="#faf8f4" />
+
+  <!-- Bold Editorial Header (Tuned for 4.5-4.8cm Cards) -->
+  <text x="500" y="58" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="68" font-weight="700" fill="#8e1e30" letter-spacing="0.4">Riverside Palace</text>
+  <text x="500" y="104" text-anchor="middle" font-family="'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif" font-size="33" font-weight="700" fill="#3a201e">360D Bến Vân Đồn, Q.4 · Sảnh Seine</text>
+
+  <!-- Inner Map Canvas -->
+  <rect x="14" y="126" width="972" height="860" rx="18" ry="18" fill="#ffffff" />
+
+  <g clip-path="url(#map-compact-frame-clip)">
+    <!-- Waterways -->
+    <polygon points="0,286 1000,294 1000,414 0,400" fill="#b7ddf0" />
+    <polygon points="0,738 1000,852 1000,944 0,830" fill="#b7ddf0" />
+    <polygon points="246,796 326,808 272,1000 198,1000" fill="#b7ddf0" />
+
+    <!-- Waterway Labels -->
+    <text x="424" y="358" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="26" font-weight="700" font-style="italic" fill="#145374">Kênh Bến Nghé</text>
+    <text x="464" y="838" text-anchor="middle" transform="rotate(6.5 464 838)" font-family="'Be Vietnam Pro', sans-serif" font-size="25" font-weight="700" font-style="italic" fill="#145374">Kênh Tẻ</text>
+
+    <!-- 1. ĐẠI LỘ VÕ VĂN KIỆT (North Dual Boulevard) -->
+    <rect x="0" y="202" width="1000" height="70" fill="#e6c0bc" />
+    <line x1="0" y1="202" x2="1000" y2="202" stroke="#c9958f" stroke-width="1.6" />
+    <line x1="0" y1="272" x2="1000" y2="272" stroke="#c9958f" stroke-width="1.6" />
+    <rect x="0" y="234" width="1000" height="6" fill="#ffffff" />
+
+    <!-- 2. BẾN VÂN ĐỒN (Primary Venue Boulevard) -->
+    <rect x="176" y="446" width="824" height="52" fill="#e6c0bc" />
+    <line x1="176" y1="446" x2="1000" y2="446" stroke="#c9958f" stroke-width="1.6" />
+    <line x1="176" y1="498" x2="1000" y2="498" stroke="#c9958f" stroke-width="1.6" />
+    <line x1="176" y1="472" x2="1000" y2="472" stroke="#ffffff" stroke-width="3" />
+
+    <!-- 3. HOÀNG DIỆU (East Cross Street) -->
+    <rect x="688" y="592" width="312" height="36" fill="#e6c0bc" />
+    <line x1="688" y1="592" x2="1000" y2="592" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="688" y1="628" x2="1000" y2="628" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="688" y1="610" x2="1000" y2="610" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+
+    <!-- 5. NGUYỄN KHOÁI (Connects Bến Vân Đồn cleanly to Tôn Thất Thuyết) -->
+    <rect x="576" y="494" width="30" height="228" fill="#e6c0bc" />
+    <line x1="576" y1="498" x2="576" y2="716" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="606" y1="498" x2="606" y2="720" stroke="#c9958f" stroke-width="1.4" />
+
+    <!-- 6. HẺM 360 (Lối vào Riverside Palace & Bãi xe) -->
+    <rect x="474" y="494" width="24" height="214" fill="#e6c0bc" />
+    <path d="M 476,522 L 450,522" fill="none" stroke="#e6c0bc" stroke-width="15" />
+    <path d="M 486,488 L 486,522 L 454,522" fill="none" stroke="#8e1e30" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 464,515 L 452,522 L 464,529" fill="none" stroke="#8e1e30" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="498" y="514" width="10" height="16" fill="#e6c0bc" />
+    <rect x="504" y="508" width="40" height="40" rx="8" fill="#175987" />
+    <text x="524" y="537" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="26" font-weight="700" fill="#ffffff">P</text>
+    <text x="524" y="574" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="20" font-weight="700" fill="#175987" stroke="#ffffff" stroke-width="5" paint-order="stroke">Bãi xe</text>
+
+    <!-- 8. NGUYỄN THÁI HỌC + CẦU ÔNG LÃNH (Connects cleanly to Tôn Thất Thuyết) -->
+    <rect x="728" y="126" width="32" height="622" fill="#e6c0bc" />
+    <line x1="728" y1="126" x2="728" y2="740" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="760" y1="126" x2="760" y2="744" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="744" y1="126" x2="744" y2="740" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+    <rect x="724" y="276" width="40" height="156" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
+    <line x1="744" y1="276" x2="744" y2="432" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="10 9" />
+    <path d="M 718,268 L 724,276 L 764,276 L 770,268" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 718,440 L 724,432 L 764,432 L 770,440" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- 9. CALMETTE + CẦU CALMETTE + NHÁNH XUỐNG BẾN VÂN ĐỒN (Connects cleanly to Tôn Thất Thuyết) -->
+    <rect x="908" y="126" width="32" height="646" fill="#e6c0bc" />
+    <line x1="908" y1="126" x2="908" y2="764" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="940" y1="126" x2="940" y2="768" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="924" y1="126" x2="924" y2="764" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+    <path d="M 909,374 Q 909,458 830,466 L 830,492 Q 931,484 931,374 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
+    <path d="M 904,398 Q 900,452 844,460" fill="none" stroke="#8e1e30" stroke-width="3.6" stroke-linecap="round" />
+    <path d="M 854,452 L 842,460 L 855,466" fill="none" stroke="#8e1e30" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="904" y="276" width="40" height="156" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
+    <line x1="924" y1="276" x2="924" y2="432" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="10 9" />
+    <path d="M 898,268 L 904,276 L 944,276 L 950,268" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 898,440 L 904,432 L 944,432 L 950,440" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- 4. TÔN THẤT THUYẾT (Drawn over north-south connectors so T-junctions look seamless) -->
+    <path d="M 192,664 L 1010,774" fill="none" stroke="#c9958f" stroke-width="43" stroke-linecap="round" />
+    <path d="M 192,664 L 1010,774" fill="none" stroke="#e6c0bc" stroke-width="40" stroke-linecap="round" />
+
+    <!-- 7. KHÁNH HỘI + CẦU KÊNH TẺ (Hướng Q.7) -->
+    <rect x="668" y="494" width="36" height="506" fill="#e6c0bc" />
+    <line x1="668" y1="498" x2="668" y2="1000" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="704" y1="498" x2="704" y2="1000" stroke="#c9958f" stroke-width="1.4" />
+    <line x1="686" y1="498" x2="686" y2="1000" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+    <g>
+      <rect x="663" y="794" width="46" height="106" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
+      <line x1="686" y1="794" x2="686" y2="900" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="9 8" />
+      <path d="M 657,786 L 663,794 L 709,794 L 715,786" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 657,908 L 663,900 L 709,900 L 715,908" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+    </g>
+
+    <!-- 10. NGUYỄN VĂN CỪ + CẦU NGUYỄN VĂN CỪ + DƯƠNG BÁ TRẠC + NHÁNH XUỐNG BẾN VÂN ĐỒN -->
+    <g transform="rotate(6.2 192 460)">
+      <rect x="170" y="80" width="44" height="960" fill="#e6c0bc" />
+      <line x1="170" y1="80" x2="170" y2="1040" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="214" y1="80" x2="214" y2="1040" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="192" y1="80" x2="192" y2="1040" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="11 10" />
+    </g>
+    <!-- Vòng xoay nhánh cầu phía Tây -->
+    <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#7d3b3b" stroke-width="38" stroke-linecap="round" />
+    <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#e0b2ad" stroke-width="33" stroke-linecap="round" />
+    <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+    <!-- Nhánh cầu nối Võ Văn Kiệt & Bến Vân Đồn -->
+    <path d="M 206,334 Q 222,262 282,256 L 282,230 Q 196,236 184,334 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
+    <path d="M 198,410 Q 214,458 274,464 L 274,490 Q 192,482 176,410 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
+    <!-- Thân cầu vượt Nguyễn Văn Cừ -->
+    <g transform="rotate(6.2 192 460)">
+      <rect x="166" y="218" width="52" height="418" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.8" />
+      <line x1="192" y1="218" x2="192" y2="636" stroke="#ffffff" stroke-width="2.8" stroke-dasharray="11 10" />
+      <path d="M 159,210 L 166,218 L 218,218 L 225,210" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
+      <path d="M 159,644 L 166,636 L 218,636 L 225,644" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
+    </g>
+    <!-- Mũi tên dẫn đường nhánh Cầu Nguyễn Văn Cừ xuống Bến Vân Đồn -->
+    <path d="M 200,420 Q 218,452 260,458" fill="none" stroke="#8e1e30" stroke-width="3.8" stroke-linecap="round" />
+    <path d="M 248,451 L 262,458 L 248,464" fill="none" stroke="#8e1e30" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- STREET & BRIDGE LABELS (LARGE, HIGH-CONTRAST WITH CRISP HALOS FOR 4.5-4.8CM PRINT) -->
+    <g font-family="'Be Vietnam Pro', -apple-system, sans-serif" font-weight="700" fill="#2b1413" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round" paint-order="stroke">
+      <!-- Top Row above Võ Văn Kiệt -->
+      <text x="108" y="164" text-anchor="middle" font-size="22.5">NGUYỄN</text>
+      <text x="108" y="191" text-anchor="middle" font-size="22.5">VĂN CỪ</text>
+      <text x="470" y="183" text-anchor="middle" font-size="27.5" letter-spacing="0.3">ĐẠI LỘ VÕ VĂN KIỆT</text>
+      <text x="744" y="164" text-anchor="middle" font-size="21">NGUYỄN</text>
+      <text x="744" y="190" text-anchor="middle" font-size="21">THÁI HỌC</text>
+      <text x="916" y="182" text-anchor="middle" font-size="21.5">CALMETTE</text>
+
+      <!-- Bridges across Kênh Bến Nghé (Horizontal for effortless reading) -->
+      <text x="96" y="340" text-anchor="middle" font-size="21.5" stroke="#e4f3fb" stroke-width="7">CẦU NGUYỄN</text>
+      <text x="96" y="368" text-anchor="middle" font-size="21.5" stroke="#e4f3fb" stroke-width="7">VĂN CỪ</text>
+
+      <text x="646" y="340" text-anchor="middle" font-size="22" stroke="#e4f3fb" stroke-width="7">CẦU</text>
+      <text x="646" y="368" text-anchor="middle" font-size="22" stroke="#e4f3fb" stroke-width="7">ÔNG LÃNH</text>
+
+      <text x="834" y="340" text-anchor="middle" font-size="21" stroke="#e4f3fb" stroke-width="7">CẦU</text>
+      <text x="834" y="368" text-anchor="middle" font-size="21" stroke="#e4f3fb" stroke-width="7">CALMETTE</text>
+
+      <!-- Main Destination Boulevard & Cross Streets -->
+      <text x="576" y="438" text-anchor="middle" font-size="29" letter-spacing="0.4">BẾN VÂN ĐỒN</text>
+      <text x="848" y="580" text-anchor="middle" font-size="25">HOÀNG DIỆU</text>
+      <text x="591" y="616" text-anchor="middle" transform="rotate(-90 591 616)" font-size="21">N. KHOÁI</text>
+      <text x="686" y="608" text-anchor="middle" transform="rotate(-90 686 608)" font-size="23">KHÁNH HỘI</text>
+
+      <!-- South Avenue & Approaches -->
+      <text x="484" y="736" text-anchor="middle" transform="rotate(7.6 484 736)" font-size="25">TÔN THẤT THUYẾT</text>
+
+      <text x="842" y="852" text-anchor="middle" font-size="25">CẦU KÊNH TẺ</text>
+      <text x="842" y="882" text-anchor="middle" font-size="21" fill="#6b4540">(Hướng Q.7)</text>
+
+      <text x="138" y="924" text-anchor="middle" font-size="22">DƯƠNG BÁ TRẠC</text>
+      <text x="138" y="954" text-anchor="middle" font-size="20" fill="#6b4540">(Hướng Q.8)</text>
+    </g>
+
+    <!-- RIVERSIDE PALACE HERO BUILDING + HEART PIN + HIGH-CONTRAST CALLOUT -->
+    <rect x="360" y="498" width="90" height="42" rx="8" fill="#fae8eb" stroke="#8e1e30" stroke-width="3" />
+    <rect x="194" y="556" width="274" height="84" rx="12" fill="rgba(110, 20, 30, 0.16)" />
+    <rect x="190" y="552" width="274" height="84" rx="12" fill="#ffffff" stroke="#8e1e30" stroke-width="3.6" />
+    <text x="327" y="588" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="25" font-weight="700" fill="#8e1e30" letter-spacing="0.2">RIVERSIDE PALACE</text>
+    <text x="327" y="620" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="19.5" font-weight="700" fill="#3a201e">Sảnh Seine · Vào Hẻm 360</text>
+    <g transform="translate(414, 514)">
+      <path d="M 0,0 C -19,-22 -28,-38 -28,-51 A 28,28 0 1,1 28,-51 C 28,-38 19,-22 0,0 Z" fill="#8e1e30" stroke="#ffffff" stroke-width="3.4" />
+      <path d="M 0,-38 C -4.6,-44 -13,-44 -13,-35 C -13,-27 -4.6,-21 0,-17 C 4.6,-21 13,-27 13,-35 C 13,-44 4.6,-44 0,-38 Z" fill="#ffffff" />
+    </g>
+  </g>
+
+  <!-- Crisp Outer Map Frame Border -->
+  <rect x="14" y="126" width="972" height="860" rx="18" ry="18" fill="none" stroke="#bfa599" stroke-width="2.8" />
+</svg>

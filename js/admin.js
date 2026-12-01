@@ -3257,6 +3257,7 @@
         marginXmm: 15,
         marginYmm: 13.5,
         safePadMm: 4.0,
+        mapVariant: "full",
         sheetWidth: "180mm",
         pageMargin: "13.5mm 15mm",
         cellPadding: "0",
@@ -3278,6 +3279,7 @@
         marginXmm: 15,
         marginYmm: 28.5,
         safePadMm: 3.5,
+        mapVariant: "full",
         sheetWidth: "180mm",
         pageMargin: "28.5mm 15mm",
         cellPadding: "0",
@@ -3285,6 +3287,28 @@
         cellHeight: "60mm",
         name: "Thẻ Vuông QR Cỡ Lớn (6×6cm • 1 hàng 3 thẻ • 12 thẻ/tờ A4)",
         shortName: "12 Thẻ Vuông 6×6cm (1 hàng 3 thẻ)"
+      };
+    }
+    if (layoutMode === "square_qr_md") {
+      return {
+        cols: 4,
+        rows: 5,
+        itemsPerSheet: 20,
+        cellWmm: 48,
+        cellHmm: 48,
+        gridWmm: 192,
+        gridHmm: 240,
+        marginXmm: 9,
+        marginYmm: 28.5,
+        safePadMm: 2.0,
+        mapVariant: "compact",
+        sheetWidth: "192mm",
+        pageMargin: "28.5mm 9mm",
+        cellPadding: "0",
+        cellWidth: "48mm",
+        cellHeight: "48mm",
+        name: "Thẻ Vuông QR + Bản Đồ Gọn (4.8×4.8cm • 4×5 • 20 thẻ/tờ A4)",
+        shortName: "20 Thẻ Vuông 4.8×4.8cm"
       };
     }
     if (layoutMode === "square_qr_sm") {
@@ -3298,7 +3322,8 @@
         gridHmm: 270,
         marginXmm: 15,
         marginYmm: 13.5,
-        safePadMm: 2.5,
+        safePadMm: 2.0,
+        mapVariant: "compact",
         sheetWidth: "180mm",
         pageMargin: "13.5mm 15mm",
         cellPadding: "0",
@@ -3320,6 +3345,7 @@
         marginXmm: 7.5,
         marginYmm: 7.95,
         safePadMm: 2.2,
+        mapVariant: "compact",
         sheetWidth: "195mm",
         pageMargin: "7.95mm 7.5mm",
         cellPadding: "0",
@@ -3339,7 +3365,8 @@
       gridHmm: 280,
       marginXmm: 9,
       marginYmm: 8.5,
-      safePadMm: 3.0,
+      safePadMm: 2.5,
+      mapVariant: "compact",
       sheetWidth: "192mm",
       pageMargin: "8.5mm 9mm",
       cellPadding: "1.8mm 2.2mm",
@@ -3350,11 +3377,14 @@
     };
   }
 
-  function getBackMapAssetUrl() {
+  function getBackMapAssetUrl(isCompact = false) {
+    const file = isCompact
+      ? "ban-do-riverside-palace-card-compact.svg"
+      : "ban-do-riverside-palace-card.svg";
     if (window.location.protocol === "file:") {
-      return new URL("./assets/ban-do-riverside-palace-card.svg", window.location.href).href;
+      return new URL(`./assets/${file}`, window.location.href).href;
     }
-    return new URL("/assets/ban-do-riverside-palace-card.svg", window.location.origin).href;
+    return new URL(`/assets/${file}`, window.location.origin).href;
   }
 
   function getBackMapMasterSvgDefHtml() {
@@ -3362,6 +3392,9 @@
   <defs>
     <clipPath id="td-map-frame-clip">
       <rect x="18" y="114" width="964" height="868" rx="18" ry="18" />
+    </clipPath>
+    <clipPath id="td-map-compact-frame-clip">
+      <rect x="14" y="126" width="972" height="860" rx="18" ry="18" />
     </clipPath>
     <g id="td-traffic-light">
       <rect x="-5.5" y="-13.5" width="11" height="27" rx="5.5" fill="#2c1d1c" stroke="#ffffff" stroke-width="1.2" />
@@ -3574,6 +3607,124 @@
     </g>
     <rect x="18" y="114" width="964" height="868" rx="18" ry="18" fill="none" stroke="#bfa599" stroke-width="2.5" />
   </g>
+  <g id="td-back-map-compact" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+    <text x="500" y="58" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="68" font-weight="700" fill="#8e1e30" letter-spacing="0.4">Riverside Palace</text>
+    <text x="500" y="104" text-anchor="middle" font-family="'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif" font-size="33" font-weight="700" fill="#3a201e">360D Bến Vân Đồn, Q.4 · Sảnh Seine</text>
+    <rect x="14" y="126" width="972" height="860" rx="18" ry="18" fill="#ffffff" />
+    <g clip-path="url(#td-map-compact-frame-clip)">
+      <polygon points="0,286 1000,294 1000,414 0,400" fill="#b7ddf0" />
+      <polygon points="0,738 1000,852 1000,944 0,830" fill="#b7ddf0" />
+      <polygon points="246,796 326,808 272,1000 198,1000" fill="#b7ddf0" />
+      <text x="424" y="358" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="26" font-weight="700" font-style="italic" fill="#145374">Kênh Bến Nghé</text>
+      <text x="464" y="838" text-anchor="middle" transform="rotate(6.5 464 838)" font-family="'Be Vietnam Pro', sans-serif" font-size="25" font-weight="700" font-style="italic" fill="#145374">Kênh Tẻ</text>
+      <rect x="0" y="202" width="1000" height="70" fill="#e6c0bc" />
+      <line x1="0" y1="202" x2="1000" y2="202" stroke="#c9958f" stroke-width="1.6" />
+      <line x1="0" y1="272" x2="1000" y2="272" stroke="#c9958f" stroke-width="1.6" />
+      <rect x="0" y="234" width="1000" height="6" fill="#ffffff" />
+      <rect x="176" y="446" width="824" height="52" fill="#e6c0bc" />
+      <line x1="176" y1="446" x2="1000" y2="446" stroke="#c9958f" stroke-width="1.6" />
+      <line x1="176" y1="498" x2="1000" y2="498" stroke="#c9958f" stroke-width="1.6" />
+      <line x1="176" y1="472" x2="1000" y2="472" stroke="#ffffff" stroke-width="3" />
+      <rect x="688" y="592" width="312" height="36" fill="#e6c0bc" />
+      <line x1="688" y1="592" x2="1000" y2="592" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="688" y1="628" x2="1000" y2="628" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="688" y1="610" x2="1000" y2="610" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <rect x="576" y="494" width="30" height="228" fill="#e6c0bc" />
+      <line x1="576" y1="498" x2="576" y2="716" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="606" y1="498" x2="606" y2="720" stroke="#c9958f" stroke-width="1.4" />
+      <rect x="474" y="494" width="24" height="214" fill="#e6c0bc" />
+      <path d="M 476,522 L 450,522" fill="none" stroke="#e6c0bc" stroke-width="15" />
+      <path d="M 486,488 L 486,522 L 454,522" fill="none" stroke="#8e1e30" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 464,515 L 452,522 L 464,529" fill="none" stroke="#8e1e30" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="498" y="514" width="10" height="16" fill="#e6c0bc" />
+      <rect x="504" y="508" width="40" height="40" rx="8" fill="#175987" />
+      <text x="524" y="537" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="26" font-weight="700" fill="#ffffff">P</text>
+      <text x="524" y="574" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="20" font-weight="700" fill="#175987" stroke="#ffffff" stroke-width="5" paint-order="stroke">Bãi xe</text>
+      <rect x="728" y="126" width="32" height="622" fill="#e6c0bc" />
+      <line x1="728" y1="126" x2="728" y2="740" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="760" y1="126" x2="760" y2="744" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="744" y1="126" x2="744" y2="740" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <rect x="724" y="276" width="40" height="156" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
+      <line x1="744" y1="276" x2="744" y2="432" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="10 9" />
+      <path d="M 718,268 L 724,276 L 764,276 L 770,268" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 718,440 L 724,432 L 764,432 L 770,440" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+      <rect x="908" y="126" width="32" height="646" fill="#e6c0bc" />
+      <line x1="908" y1="126" x2="908" y2="764" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="940" y1="126" x2="940" y2="768" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="924" y1="126" x2="924" y2="764" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <path d="M 909,374 Q 909,458 830,466 L 830,492 Q 931,484 931,374 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
+      <path d="M 904,398 Q 900,452 844,460" fill="none" stroke="#8e1e30" stroke-width="3.6" stroke-linecap="round" />
+      <path d="M 854,452 L 842,460 L 855,466" fill="none" stroke="#8e1e30" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="904" y="276" width="40" height="156" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
+      <line x1="924" y1="276" x2="924" y2="432" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="10 9" />
+      <path d="M 898,268 L 904,276 L 944,276 L 950,268" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 898,440 L 904,432 L 944,432 L 950,440" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 192,664 L 1010,774" fill="none" stroke="#c9958f" stroke-width="43" stroke-linecap="round" />
+      <path d="M 192,664 L 1010,774" fill="none" stroke="#e6c0bc" stroke-width="40" stroke-linecap="round" />
+      <rect x="668" y="494" width="36" height="506" fill="#e6c0bc" />
+      <line x1="668" y1="498" x2="668" y2="1000" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="704" y1="498" x2="704" y2="1000" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="686" y1="498" x2="686" y2="1000" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <g>
+        <rect x="663" y="794" width="46" height="106" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
+        <line x1="686" y1="794" x2="686" y2="900" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="9 8" />
+        <path d="M 657,786 L 663,794 L 709,794 L 715,786" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+        <path d="M 657,908 L 663,900 L 709,900 L 715,908" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+      </g>
+      <g transform="rotate(6.2 192 460)">
+        <rect x="170" y="80" width="44" height="960" fill="#e6c0bc" />
+        <line x1="170" y1="80" x2="170" y2="1040" stroke="#c9958f" stroke-width="1.4" />
+        <line x1="214" y1="80" x2="214" y2="1040" stroke="#c9958f" stroke-width="1.4" />
+        <line x1="192" y1="80" x2="192" y2="1040" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="11 10" />
+      </g>
+      <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#7d3b3b" stroke-width="38" stroke-linecap="round" />
+      <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#e0b2ad" stroke-width="33" stroke-linecap="round" />
+      <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <path d="M 206,334 Q 222,262 282,256 L 282,230 Q 196,236 184,334 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
+      <path d="M 198,410 Q 214,458 274,464 L 274,490 Q 192,482 176,410 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
+      <g transform="rotate(6.2 192 460)">
+        <rect x="166" y="218" width="52" height="418" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.8" />
+        <line x1="192" y1="218" x2="192" y2="636" stroke="#ffffff" stroke-width="2.8" stroke-dasharray="11 10" />
+        <path d="M 159,210 L 166,218 L 218,218 L 225,210" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
+        <path d="M 159,644 L 166,636 L 218,636 L 225,644" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
+      </g>
+      <path d="M 200,420 Q 218,452 260,458" fill="none" stroke="#8e1e30" stroke-width="3.8" stroke-linecap="round" />
+      <path d="M 248,451 L 262,458 L 248,464" fill="none" stroke="#8e1e30" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+      <g font-family="'Be Vietnam Pro', -apple-system, sans-serif" font-weight="700" fill="#2b1413" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round" paint-order="stroke">
+        <text x="108" y="164" text-anchor="middle" font-size="22.5">NGUYỄN</text>
+        <text x="108" y="191" text-anchor="middle" font-size="22.5">VĂN CỪ</text>
+        <text x="470" y="183" text-anchor="middle" font-size="27.5" letter-spacing="0.3">ĐẠI LỘ VÕ VĂN KIỆT</text>
+        <text x="744" y="164" text-anchor="middle" font-size="21">NGUYỄN</text>
+        <text x="744" y="190" text-anchor="middle" font-size="21">THÁI HỌC</text>
+        <text x="916" y="182" text-anchor="middle" font-size="21.5">CALMETTE</text>
+        <text x="96" y="340" text-anchor="middle" font-size="21.5" stroke="#e4f3fb" stroke-width="7">CẦU NGUYỄN</text>
+        <text x="96" y="368" text-anchor="middle" font-size="21.5" stroke="#e4f3fb" stroke-width="7">VĂN CỪ</text>
+        <text x="646" y="340" text-anchor="middle" font-size="22" stroke="#e4f3fb" stroke-width="7">CẦU</text>
+        <text x="646" y="368" text-anchor="middle" font-size="22" stroke="#e4f3fb" stroke-width="7">ÔNG LÃNH</text>
+        <text x="834" y="340" text-anchor="middle" font-size="21" stroke="#e4f3fb" stroke-width="7">CẦU</text>
+        <text x="834" y="368" text-anchor="middle" font-size="21" stroke="#e4f3fb" stroke-width="7">CALMETTE</text>
+        <text x="576" y="438" text-anchor="middle" font-size="29" letter-spacing="0.4">BẾN VÂN ĐỒN</text>
+        <text x="848" y="580" text-anchor="middle" font-size="25">HOÀNG DIỆU</text>
+        <text x="591" y="616" text-anchor="middle" transform="rotate(-90 591 616)" font-size="21">N. KHOÁI</text>
+        <text x="686" y="608" text-anchor="middle" transform="rotate(-90 686 608)" font-size="23">KHÁNH HỘI</text>
+        <text x="484" y="736" text-anchor="middle" transform="rotate(7.6 484 736)" font-size="25">TÔN THẤT THUYẾT</text>
+        <text x="842" y="852" text-anchor="middle" font-size="25">CẦU KÊNH TẺ</text>
+        <text x="842" y="882" text-anchor="middle" font-size="21" fill="#6b4540">(Hướng Q.7)</text>
+        <text x="138" y="924" text-anchor="middle" font-size="22">DƯƠNG BÁ TRẠC</text>
+        <text x="138" y="954" text-anchor="middle" font-size="20" fill="#6b4540">(Hướng Q.8)</text>
+      </g>
+      <rect x="360" y="498" width="90" height="42" rx="8" fill="#fae8eb" stroke="#8e1e30" stroke-width="3" />
+      <rect x="194" y="556" width="274" height="84" rx="12" fill="rgba(110, 20, 30, 0.16)" />
+      <rect x="190" y="552" width="274" height="84" rx="12" fill="#ffffff" stroke="#8e1e30" stroke-width="3.6" />
+      <text x="327" y="588" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="25" font-weight="700" fill="#8e1e30" letter-spacing="0.2">RIVERSIDE PALACE</text>
+      <text x="327" y="620" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="19.5" font-weight="700" fill="#3a201e">Sảnh Seine · Vào Hẻm 360</text>
+      <g transform="translate(414, 514)">
+        <path d="M 0,0 C -19,-22 -28,-38 -28,-51 A 28,28 0 1,1 28,-51 C 28,-38 19,-22 0,0 Z" fill="#8e1e30" stroke="#ffffff" stroke-width="3.4" />
+        <path d="M 0,-38 C -4.6,-44 -13,-44 -13,-35 C -13,-27 -4.6,-21 0,-17 C 4.6,-21 13,-27 13,-35 C 13,-44 4.6,-44 0,-38 Z" fill="#ffffff" />
+      </g>
+    </g>
+    <rect x="14" y="126" width="972" height="860" rx="18" ry="18" fill="none" stroke="#bfa599" stroke-width="2.8" />
+  </g>
 </svg>`;
   }
 
@@ -3780,10 +3931,12 @@ html, body {
       return;
     }
 
+    const defaultCompactMap = cfg.mapVariant === "compact";
+    const defaultMapHref = defaultCompactMap ? "#td-back-map-compact" : "#td-back-map-master";
     const totalCells = cfg.cols * cfg.rows;
     let mapCellsHtml = "";
     for (let i = 0; i < totalCells; i++) {
-      mapCellsHtml += `<div class="map-cell"><svg viewBox="0 0 1000 1000" role="img" aria-label="Bản đồ Riverside Palace"><use href="#td-back-map-master" /></svg></div>`;
+      mapCellsHtml += `<div class="map-cell"><svg viewBox="0 0 1000 1000" role="img" aria-label="Bản đồ Riverside Palace"><use class="js-map-use" href="${defaultMapHref}" /></svg></div>`;
     }
 
     let testFrontHtml = "";
@@ -4029,6 +4182,7 @@ html, body {
       <label class="tb-field" title="Dịch toàn bộ lưới bản đồ xuống dưới (+) hoặc lên trên (-) nếu máy in bị lệch dọc khi đút giấy lần 2">Bù dọc Y (mm): <input type="number" id="cal-dy" min="-8" max="8" step="0.5" value="0" /></label>
       <label class="tb-field" title="Khoảng đệm an toàn quanh mỗi ô bản đồ để khi cắt không bao giờ phạm vào chữ">Lề an toàn (mm): <input type="number" id="cal-pad" min="1.5" max="7" step="0.5" value="${cfg.safePadMm}" /></label>
       <label class="tb-check"><input type="checkbox" id="cal-bleed" checked /> Phủ nền kem tràn tờ (#FBF7F2)</label>
+      <label class="tb-check" title="Phóng to chữ đường và giản lược chi tiết nhỏ để dễ đọc trên thẻ 4.5-4.8cm"><input type="checkbox" id="cal-compact-map" ${defaultCompactMap ? "checked" : ""} /> Bản đồ gọn chữ to</label>
       <label class="tb-check"><input type="checkbox" id="cal-rot" /> Xoay 180° (nếu máy lật ngược)</label>
       <button type="button" class="reset-btn" id="cal-reset">↺ Về mặc định</button>
     </div>
@@ -4044,10 +4198,19 @@ html, body {
       var inpDy = document.getElementById("cal-dy");
       var inpPad = document.getElementById("cal-pad");
       var chkBleed = document.getElementById("cal-bleed");
+      var chkCompactMap = document.getElementById("cal-compact-map");
       var chkRot = document.getElementById("cal-rot");
       var btnReset = document.getElementById("cal-reset");
       var defaultPad = ${cfg.safePadMm};
+      var defaultCompact = ${defaultCompactMap ? "true" : "false"};
       var isTest = ${isTestMode ? "true" : "false"};
+
+      function syncMapVariant() {
+        var href = chkCompactMap && chkCompactMap.checked ? "#td-back-map-compact" : "#td-back-map-master";
+        host.querySelectorAll(".js-map-use").forEach(function(el) {
+          el.setAttribute("href", href);
+        });
+      }
 
       function renderPages(count) {
         var n = Math.max(1, Math.min(80, parseInt(count, 10) || 1));
@@ -4057,6 +4220,7 @@ html, body {
           html += '<div class="a4-page is-map-back"><div class="sheet-orient-tag">' + tag + '</div><div class="a4-grid">' + mapCells + '</div></div>';
         }
         host.innerHTML = html;
+        syncMapVariant();
       }
 
       function applyCal() {
@@ -4069,6 +4233,7 @@ html, body {
         root.setProperty("--safe-pad", pad + "mm");
         root.setProperty("--sheet-bg", chkBleed.checked ? "#FBF7F2" : "#ffffff");
         root.setProperty("--cell-rot", chkRot.checked ? "180deg" : "0deg");
+        syncMapVariant();
       }
 
       renderPages(${safePages});
@@ -4079,12 +4244,14 @@ html, body {
       inpDy.addEventListener("input", applyCal);
       inpPad.addEventListener("input", applyCal);
       chkBleed.addEventListener("change", applyCal);
+      if (chkCompactMap) chkCompactMap.addEventListener("change", applyCal);
       chkRot.addEventListener("change", applyCal);
       btnReset.addEventListener("click", function() {
         inpDx.value = "0";
         inpDy.value = "0";
         inpPad.value = String(defaultPad);
         chkBleed.checked = true;
+        if (chkCompactMap) chkCompactMap.checked = defaultCompact;
         chkRot.checked = false;
         if (inpPages) { inpPages.value = "1"; renderPages(1); }
         applyCal();
@@ -4101,7 +4268,7 @@ html, body {
     const layoutMode =
       (overrideOpts && overrideOpts.layoutMode) ||
       (qrLayoutStyle && qrLayoutStyle.value) ||
-      "square_qr";
+      "square_qr_md";
     const targetUrl =
       (overrideOpts && overrideOpts.targetUrl) ||
       (qrUrlInput && qrUrlInput.value.trim()) ||
@@ -4802,7 +4969,7 @@ html, body {
     const namedCount = names.length;
     if (qrBatchNamedCount) qrBatchNamedCount.textContent = String(namedCount);
 
-    const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+    const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
     const cfg = getLayoutSheetConfig(layoutMode);
     const targetTotal = Math.max(
       namedCount,
@@ -4891,14 +5058,24 @@ html, body {
     });
     const mapBackSyncInfo = document.getElementById("map-back-sync-info");
     if (mapBackSyncInfo) {
+      const liveMapMm = Math.round((Math.min(cfg.cellWmm, cfg.cellHmm) - cfg.safePadMm * 2) * 10) / 10;
+      const isCompact = cfg.mapVariant === "compact";
       const sizeNote =
         cfg.cellWmm >= 85
-          ? "Cỡ rộng đọc bản đồ rất rõ nét."
+          ? "Cỡ rộng đọc bản đồ chi tiết rất rõ nét."
           : cfg.cellWmm >= 58
-            ? "Mẹo: muốn chữ bản đồ to rõ nhất cho khách lớn tuổi, bạn có thể chọn kiểu 9×9cm (6 thẻ/tờ A4)."
-            : "Lưu ý: khổ thẻ nhỏ nên cân nhắc chọn 6×6cm hoặc 9×9cm để tên đường dễ đọc.";
+            ? "Đang dùng bản đồ đầy đủ chi tiết (muốn to hơn cho khách lớn tuổi có thể chọn 9×9cm)."
+            : `Đã tự bật bản đồ gọn chữ to riêng cho khổ nhỏ (vùng in ${liveMapMm}×${liveMapMm}mm, dễ đọc tên đường và lối vào Hẻm 360).`;
       mapBackSyncInfo.innerHTML =
         `Đang khóa khớp lưới đối xứng tâm A4: <strong>${cfg.shortName} (${cfg.cols}×${cfg.rows} ô · Lề ${cfg.marginXmm}mm / ${cfg.marginYmm}mm)</strong>. Phủ tràn nền kem + vùng an toàn <strong>${cfg.safePadMm}mm</strong> mỗi ô để máy in lệch 1-2mm cắt vẫn không phạm chữ. ${sizeNote}`;
+      const mapBackPreviewThumb = document.getElementById("map-back-preview-thumb");
+      if (mapBackPreviewThumb) {
+        const nextThumb = getBackMapAssetUrl(isCompact);
+        if (mapBackPreviewThumb.getAttribute("data-map-variant") !== (isCompact ? "compact" : "full")) {
+          mapBackPreviewThumb.setAttribute("data-map-variant", isCompact ? "compact" : "full");
+          mapBackPreviewThumb.src = nextThumb;
+        }
+      }
     }
     const btnPrintMapBackEl = document.getElementById("btn-print-map-back");
     if (btnPrintMapBackEl) {
@@ -4939,7 +5116,7 @@ html, body {
 
   if (btnPrintMixedA4) {
     btnPrintMixedA4.addEventListener("click", () => {
-      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
       const cfg = getLayoutSheetConfig(layoutMode);
       const isSquareQr = layoutMode.startsWith("square_qr");
       const isPinterestStrip = layoutMode === "pinterest_strip";
@@ -5127,7 +5304,7 @@ html, body {
   if (btnPrintQrSheet) {
     btnPrintQrSheet.addEventListener("click", () => {
       renderLuxuryWeddingQR(true);
-      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
       const cfg = getLayoutSheetConfig(layoutMode);
       const isSquareQr = layoutMode.startsWith("square_qr");
       const isPinterestStrip = layoutMode === "pinterest_strip";
@@ -5166,7 +5343,7 @@ html, body {
   const btnPrintMapBack = document.getElementById("btn-print-map-back");
   if (btnPrintMapBack) {
     btnPrintMapBack.addEventListener("click", () => {
-      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
       openBacksideMapPrintWindow({ layoutMode, pageCount: 1 });
     });
   }
@@ -5174,7 +5351,7 @@ html, body {
   const btnPrintDuplexTest = document.getElementById("btn-print-duplex-test");
   if (btnPrintDuplexTest) {
     btnPrintDuplexTest.addEventListener("click", () => {
-      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
       const isSquareQr = layoutMode.startsWith("square_qr");
       const isPinterestStrip = layoutMode === "pinterest_strip";
       const assigned1 = getSlotGuestRecord(1);
@@ -5314,7 +5491,7 @@ html, body {
   // Advance default print range if already printed earlier
   if (slotMaxPrinted > 0 && slotPrintFromInput && slotPrintToInput) {
     const nextStart = slotMaxPrinted + 1;
-    const defaultCfg = getLayoutSheetConfig((qrLayoutStyle && qrLayoutStyle.value) || "square_qr");
+    const defaultCfg = getLayoutSheetConfig((qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md");
     slotPrintFromInput.value = String(nextStart);
     slotPrintToInput.value = String(nextStart + defaultCfg.itemsPerSheet - 1);
   }
@@ -5835,7 +6012,7 @@ html, body {
   const slotFlapCenterStyle = document.getElementById("slot-flap-center-style");
 
   function buildSlotQrOptions(n, overrideLayout) {
-    const layoutMode = overrideLayout || (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+    const layoutMode = overrideLayout || (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
     const baseCapMode = (qrCaptionStyle && qrCaptionStyle.value) || "bilingual";
     const namePosMode = (qrBatchNamePos && qrBatchNamePos.value) || "flap_only";
     const flapCenterMode = (slotFlapCenterStyle && slotFlapCenterStyle.value) || "xi_emblem";
@@ -5856,7 +6033,7 @@ html, body {
 
   document.querySelectorAll(".js-slot-quick-range").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
       const cfg = getLayoutSheetConfig(layoutMode);
       const sheetsMult = parseInt(btn.getAttribute("data-sheets") || "0", 10);
       const rawCount = parseInt(btn.getAttribute("data-count") || "0", 10);
@@ -5878,7 +6055,7 @@ html, body {
 
   if (slotPrintFromInput) {
     slotPrintFromInput.addEventListener("input", () => {
-      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
       const fromN = Math.max(1, parseInt(slotPrintFromInput.value || "1", 10) || 1);
       renderLuxuryWeddingQR(false, buildSlotQrOptions(fromN, layoutMode));
     });
@@ -5887,7 +6064,7 @@ html, body {
   if (btnPrintSlots) {
     btnPrintSlots.addEventListener("click", () => {
       ensureGuestSlotsNormalized();
-      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr";
+      const layoutMode = (qrLayoutStyle && qrLayoutStyle.value) || "square_qr_md";
       const cfg = getLayoutSheetConfig(layoutMode);
       const isSquareQr = layoutMode.startsWith("square_qr");
       const isPinterestStrip = layoutMode === "pinterest_strip";
