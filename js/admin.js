@@ -4292,16 +4292,10 @@ html, body {
           const raw = guestText.trim();
           if (/^(mời|kính mời)/i.test(raw)) {
             line1 = raw;
-          } else if (
-            /^(anh|chị|bạn|em|cô|chú|bác|dì|ông|bà|gia đình|gđ|vợ chồng|vc|hia|chế|thím|cậu|mợ|dượng|thầy|sếp|quý)/i.test(
-              raw
-            )
-          ) {
-            line1 = `Mời ${raw}`;
           } else if (/[\u4e00-\u9fff]/.test(raw)) {
             line1 = `敬邀 ${raw}`;
           } else {
-            line1 = `Mời bạn ${raw}`;
+            line1 = `Mời ${raw}`;
           }
         } else {
           line1 = "Mời Quý khách";
