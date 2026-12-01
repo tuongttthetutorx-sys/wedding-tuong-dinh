@@ -3414,14 +3414,25 @@
     <g id="td-arrow-d">
       <path d="M0,-11 L0,8 M-4,3.5 L0,9 L4,3.5" fill="none" stroke="#6c2b2c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
     </g>
+    <g id="td-c-arrow-r">
+      <path d="M-16,0 L14,0 M6,-5.5 L15,0 L6,5.5" fill="none" stroke="#6c2b2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="td-c-arrow-l">
+      <path d="M16,0 L-14,0 M-6,-5.5 L-15,0 L-6,5.5" fill="none" stroke="#6c2b2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="td-c-arrow-u">
+      <path d="M0,14 L0,-12 M-4.5,-5 L0,-13 L4.5,-5" fill="none" stroke="#6c2b2c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="td-c-arrow-d">
+      <path d="M0,-14 L0,12 M-4.5,5 L0,13 L4.5,5" fill="none" stroke="#6c2b2c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
   </defs>
   <g id="td-back-map-master" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
     <text x="500" y="56" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="60" font-weight="700" fill="#8e1e30" letter-spacing="0.5">Riverside Palace</text>
     <text x="500" y="92" text-anchor="middle" font-family="'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" fill="#3a201e">360D Bến Vân Đồn, Quận 4 · Sảnh Seine</text>
     <rect x="18" y="114" width="964" height="868" rx="18" ry="18" fill="#ffffff" />
     <g clip-path="url(#td-map-frame-clip)">
-      <polygon points="0,382 1000,388 1000,498 0,486" fill="#b7ddf0" />
-      <polygon points="0,664 1000,828 1000,906 0,742" fill="#b7ddf0" />
+      <path d="M 0,382 L 1000,388 L 1000,498 L 252,490 C 224,490 218,522 216,568 L 210,636 C 208,668 226,684 268,694 L 1000,828 L 1000,906 L 0,742 Z" fill="#b7ddf0" />
       <polygon points="274,772 344,784 282,1000 212,1000" fill="#b7ddf0" />
       <text x="485" y="446" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="21" font-weight="700" font-style="italic" fill="#185978">Kênh Bến Nghé</text>
       <text x="500" y="796" text-anchor="middle" transform="rotate(9.3 500 796)" font-family="'Be Vietnam Pro', sans-serif" font-size="20" font-weight="700" font-style="italic" fill="#185978">Kênh Tẻ</text>
@@ -3491,64 +3502,93 @@
       <use href="#td-arrow-u" x="706" y="608" />
       <use href="#td-arrow-d" x="694" y="608" />
       <g>
-        <rect x="654" y="758" width="40" height="72" fill="#d9a8a3" stroke="#8a4444" stroke-width="2" />
-        <line x1="674" y1="758" x2="674" y2="830" stroke="#ffffff" stroke-width="2" stroke-dasharray="8 7" />
-        <path d="M 650,752 L 654,758 L 690,758 L 694,752" fill="none" stroke="#8a4444" stroke-width="2" stroke-linecap="round" />
-        <path d="M 650,836 L 654,830 L 690,830 L 694,836" fill="none" stroke="#8a4444" stroke-width="2" stroke-linecap="round" />
+        <line x1="674" y1="758" x2="674" y2="862" stroke="#7d3b3b" stroke-width="41" stroke-linecap="butt" />
+        <line x1="674" y1="758" x2="674" y2="862" stroke="#d5a09a" stroke-width="36" stroke-linecap="butt" />
+        <line x1="674" y1="758" x2="674" y2="862" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="8 7" />
+        <path d="M 649,751 L 655,758 M 693,758 L 699,751 M 649,869 L 655,862 M 693,862 L 699,869" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
       </g>
-      <rect x="760" y="114" width="32" height="580" fill="#e6c0bc" />
-      <line x1="760" y1="114" x2="760" y2="694" stroke="#c9958f" stroke-width="1.2" />
-      <line x1="792" y1="114" x2="792" y2="694" stroke="#c9958f" stroke-width="1.2" />
-      <line x1="776" y1="114" x2="776" y2="694" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
+      <rect x="760" y="114" width="32" height="542" fill="#e6c0bc" />
+      <line x1="760" y1="114" x2="760" y2="638" stroke="#c9958f" stroke-width="1.2" />
+      <line x1="792" y1="114" x2="792" y2="638" stroke="#c9958f" stroke-width="1.2" />
+      <line x1="776" y1="114" x2="776" y2="650" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
       <use href="#td-arrow-u" x="783" y="228" />
       <use href="#td-arrow-d" x="769" y="228" />
-      <rect x="756" y="376" width="40" height="142" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
-      <line x1="776" y1="376" x2="776" y2="518" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
-      <path d="M 751,370 L 756,376 L 796,376 L 801,370" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M 751,524 L 756,518 L 796,518 L 801,524" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
-      <rect x="884" y="114" width="32" height="580" fill="#e6c0bc" />
-      <line x1="884" y1="114" x2="884" y2="694" stroke="#c9958f" stroke-width="1.2" />
-      <line x1="916" y1="114" x2="916" y2="694" stroke="#c9958f" stroke-width="1.2" />
-      <line x1="900" y1="114" x2="900" y2="694" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
-      <path d="M 885,432 Q 885,522 814,528 L 814,550 Q 906,544 906,432 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="1.8" />
-      <path d="M 915,432 Q 915,522 962,528 L 962,550 Q 894,544 894,432 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="1.8" />
-      <path d="M 880,455 Q 875,515 824,522" fill="none" stroke="#781822" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M 831,517 L 823,522 L 832,526" fill="none" stroke="#781822" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M 920,455 Q 925,515 954,522" fill="none" stroke="#781822" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M 947,517 L 955,522 L 947,526" fill="none" stroke="#781822" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-      <rect x="880" y="376" width="40" height="142" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
-      <line x1="900" y1="376" x2="900" y2="518" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
-      <path d="M 875,370 L 880,376 L 920,376 L 925,370" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M 875,524 L 880,518 L 920,518 L 925,524" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="776" y1="296" x2="776" y2="624" stroke="#7d3b3b" stroke-width="40.4" stroke-linecap="butt" />
+      <line x1="776" y1="296" x2="776" y2="624" stroke="#d5a09a" stroke-width="35.6" stroke-linecap="butt" />
+      <line x1="776" y1="296" x2="776" y2="624" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
+      <path d="M 751,289 L 757,296 M 795,296 L 801,289 M 751,631 L 757,624 M 795,624 L 801,631" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
+      <rect x="884" y="114" width="32" height="590" fill="#e6c0bc" />
+      <line x1="884" y1="114" x2="884" y2="704" stroke="#c9958f" stroke-width="1.2" />
+      <line x1="916" y1="114" x2="916" y2="704" stroke="#c9958f" stroke-width="1.2" />
+      <line x1="900" y1="114" x2="900" y2="700" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
+      <g fill="none" stroke="#7d3b3b" stroke-linecap="butt" stroke-linejoin="round">
+        <line x1="900" y1="296" x2="900" y2="624" stroke-width="40.4" />
+        <path d="M 900,458 Q 900,534 814,534" stroke-width="24.5" />
+        <path d="M 900,458 Q 900,534 974,534" stroke-width="24.5" />
+      </g>
+      <g fill="none" stroke="#d5a09a" stroke-linecap="butt" stroke-linejoin="round">
+        <line x1="900" y1="296" x2="900" y2="624" stroke-width="35.6" />
+        <path d="M 900,458 Q 900,534 814,534" stroke-width="20" />
+        <path d="M 900,458 Q 900,534 974,534" stroke-width="20" />
+      </g>
+      <line x1="900" y1="296" x2="900" y2="624" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
+      <path d="M 875,289 L 881,296 M 919,296 L 925,289 M 875,631 L 881,624 M 919,624 L 925,631" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
+      <g fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 880,502 Q 866,530 828,534" />
+        <path d="M 836,529 L 827,534 L 836,539" />
+        <path d="M 966,534 Q 930,530 916,500" />
+        <path d="M 915,510 L 916,500 L 924,507" />
+      </g>
       <g transform="rotate(6.2 225 500)">
         <rect x="206" y="100" width="42" height="920" fill="#e6c0bc" />
         <line x1="206" y1="100" x2="206" y2="1020" stroke="#c9958f" stroke-width="1.2" />
         <line x1="248" y1="100" x2="248" y2="1020" stroke="#c9958f" stroke-width="1.2" />
         <line x1="227" y1="100" x2="227" y2="1020" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="10 9" />
-      </g>
-      <path d="M 225,512 L 136,512 C 62,512 58,610 136,610 L 222,610" fill="none" stroke="#7d3b3b" stroke-width="40" stroke-linecap="round" />
-      <path d="M 225,512 L 136,512 C 62,512 58,610 136,610 L 222,610" fill="none" stroke="#e0b2ad" stroke-width="35" stroke-linecap="round" />
-      <path d="M 225,512 L 136,512 C 62,512 58,610 136,610 L 222,610" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
-      <path d="M 155,512 L 128,512" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" />
-      <path d="M 134,507.5 L 126,512 L 134,516.5" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M 126,610 L 160,610" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" />
-      <path d="M 154,605.5 L 162,610 L 154,614.5" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M 232,442 Q 246,356 306,350 L 306,328 Q 222,334 210,442 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="1.8" />
-      <path d="M 226,476 Q 238,522 288,528 L 288,548 Q 222,542 204,476 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="1.8" />
-      <g transform="rotate(6.2 225 500)">
-        <rect x="202" y="250" width="50" height="512" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.4" />
-        <line x1="227" y1="250" x2="227" y2="762" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
-        <path d="M 196,244 L 202,250 L 252,250 L 258,244" fill="none" stroke="#7d3b3b" stroke-width="2.4" stroke-linecap="round" />
-        <path d="M 196,768 L 202,762 L 252,762 L 258,768" fill="none" stroke="#7d3b3b" stroke-width="2.4" stroke-linecap="round" />
         <use href="#td-arrow-u" x="237" y="210" />
         <use href="#td-arrow-d" x="217" y="210" />
-        <use href="#td-arrow-d" x="216" y="704" />
-        <use href="#td-arrow-u" x="238" y="704" />
       </g>
-      <path d="M 238,392 Q 254,352 292,344" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" />
-      <path d="M 284,340 L 293,344 L 285,349" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M 224,492 Q 242,520 278,524" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" />
-      <path d="M 271,519 L 280,524 L 270,528" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+      <g fill="none" stroke-linecap="butt" stroke-linejoin="round">
+        <path d="M 212,616 L 134,616 C 64,616 64,534 134,534 L 248,534" stroke="#7d3b3b" stroke-width="33" />
+        <path d="M 212,616 L 134,616 C 64,616 64,534 134,534 L 248,534" stroke="#d5a09a" stroke-width="28" />
+      </g>
+      <g fill="none" stroke="#781822" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 168,526.5 L 138,526.5 M 144,523 L 137,526.5 L 144,530" />
+        <path d="M 138,541.5 L 168,541.5 M 162,538 L 169,541.5 L 162,545" />
+        <path d="M 168,608.5 L 138,608.5 M 144,605 L 137,608.5 L 144,612" />
+        <path d="M 138,623.5 L 168,623.5 M 162,620 L 169,623.5 L 162,627" />
+      </g>
+      <g fill="none" stroke="#7d3b3b" stroke-linecap="butt" stroke-linejoin="round">
+        <line x1="248" y1="294" x2="195" y2="780" stroke-width="46" />
+        <line x1="214" y1="616" x2="174" y2="616" stroke-width="33" />
+        <path d="M 122,350 Q 208,350 236,412" stroke-width="24.5" />
+        <path d="M 236,412 Q 258,350 334,350" stroke-width="24.5" />
+        <path d="M 294,520 Q 244,520 227,472" stroke-width="23.5" />
+        <path d="M 214,598 Q 232,548 294,548" stroke-width="23.5" />
+      </g>
+      <g fill="none" stroke="#d5a09a" stroke-linecap="butt" stroke-linejoin="round">
+        <line x1="248" y1="294" x2="195" y2="780" stroke-width="41" />
+        <line x1="214" y1="616" x2="173" y2="616" stroke-width="28" />
+        <path d="M 122,350 Q 208,350 236,412" stroke-width="20" />
+        <path d="M 236,412 Q 258,350 334,350" stroke-width="20" />
+        <path d="M 294,520 Q 244,520 227,472" stroke-width="19" />
+        <path d="M 214,598 Q 232,548 294,548" stroke-width="19" />
+      </g>
+      <line x1="248" y1="294" x2="195" y2="780" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <path d="M 198,616 L 134,616 C 64,616 64,534 134,534 L 200,534" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
+      <g fill="none" stroke="#7d3b3b" stroke-width="2.4" stroke-linecap="round">
+        <path d="M 221,285 L 227,292 M 269,296 L 276,290" />
+        <path d="M 167,784 L 174,778 M 216,782 L 222,789" />
+      </g>
+      <g fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 154,352 Q 196,356 218,382" />
+        <path d="M 209,379 L 219,383 L 216,373" />
+        <path d="M 262,378 Q 278,354 312,350" />
+        <path d="M 304,346 L 313,350 L 304,355" />
+        <path d="M 278,519 Q 250,515 236,496" />
+        <path d="M 236,505 L 235,495 L 244,500" />
+        <path d="M 232,574 Q 248,551 280,548" />
+        <path d="M 272,544 L 281,548 L 272,553" />
+      </g>
       <use href="#td-traffic-light" x="236" y="198" />
       <use href="#td-traffic-light" x="444" y="514" />
       <use href="#td-traffic-light" x="576" y="562" />
@@ -3561,15 +3601,15 @@
         <text x="126" y="294" text-anchor="middle" font-size="17.5">ĐẠI LỘ VÕ VĂN KIỆT</text>
         <text x="524" y="294" text-anchor="middle" font-size="19.5">ĐẠI LỘ VÕ VĂN KIỆT</text>
         <text x="562" y="503" text-anchor="middle" font-size="22" letter-spacing="0.4">BẾN VÂN ĐỒN</text>
-        <text x="826" y="630" text-anchor="middle" font-size="18.5">HOÀNG DIỆU</text>
+        <text x="838" y="626" text-anchor="middle" font-size="16.5">HOÀNG DIỆU</text>
         <text x="518" y="707" text-anchor="middle" transform="rotate(9.3 518 707)" font-size="18">TÔN THẤT THUYẾT</text>
         <text x="434" y="622" text-anchor="middle" transform="rotate(-90 434 622)" font-size="14.2">Hẻm 360</text>
         <text x="556" y="624" text-anchor="middle" transform="rotate(-90 556 624)" font-size="15.8">NGUYỄN KHOÁI</text>
         <text x="653" y="612" text-anchor="middle" transform="rotate(-90 653 612)" font-size="16.5">KHÁNH HỘI</text>
-        <text x="678" y="794" text-anchor="middle" transform="rotate(-90 678 794)" font-size="16">CẦU KÊNH TẺ</text>
-        <text x="647" y="896" text-anchor="middle" transform="rotate(-90 647 896)" font-size="15.8">NGUYỄN HỮU THỌ</text>
-        <text x="275" y="238" text-anchor="middle" transform="rotate(-83.8 275 238)" font-size="16.5">NGUYỄN VĂN CỪ</text>
-        <text x="190" y="426" text-anchor="middle" transform="rotate(-83.8 190 426)" font-size="16.5">CẦU NGUYỄN VĂN CỪ</text>
+        <text x="708" y="810" text-anchor="middle" transform="rotate(-90 708 810)" font-size="15.5">CẦU KÊNH TẺ</text>
+        <text x="647" y="902" text-anchor="middle" transform="rotate(-90 647 902)" font-size="15">NGUYỄN HỮU THỌ</text>
+        <text x="278" y="232" text-anchor="middle" transform="rotate(-83.8 278 232)" font-size="16">NGUYỄN VĂN CỪ</text>
+        <text x="184" y="435" text-anchor="middle" transform="rotate(-83.8 184 435)" font-size="13.5">CẦU NGUYỄN VĂN CỪ</text>
         <text x="178" y="882" text-anchor="middle" transform="rotate(-83.8 178 882)" font-size="17">DƯƠNG BÁ TRẠC</text>
         <text x="747" y="236" text-anchor="middle" transform="rotate(-90 747 236)" font-size="17">NGUYỄN THÁI HỌC</text>
         <text x="744" y="446" text-anchor="middle" transform="rotate(-90 744 446)" font-size="17">CẦU ÔNG LÃNH</text>
@@ -3612,113 +3652,176 @@
     <text x="500" y="104" text-anchor="middle" font-family="'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif" font-size="33" font-weight="700" fill="#3a201e">360D Bến Vân Đồn, Q.4 · Sảnh Seine</text>
     <rect x="14" y="126" width="972" height="860" rx="18" ry="18" fill="#ffffff" />
     <g clip-path="url(#td-map-compact-frame-clip)">
-      <polygon points="0,286 1000,294 1000,414 0,400" fill="#b7ddf0" />
-      <polygon points="0,738 1000,852 1000,944 0,830" fill="#b7ddf0" />
-      <polygon points="246,796 326,808 272,1000 198,1000" fill="#b7ddf0" />
-      <text x="424" y="358" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="26" font-weight="700" font-style="italic" fill="#145374">Kênh Bến Nghé</text>
-      <text x="464" y="838" text-anchor="middle" transform="rotate(6.5 464 838)" font-family="'Be Vietnam Pro', sans-serif" font-size="25" font-weight="700" font-style="italic" fill="#145374">Kênh Tẻ</text>
-      <rect x="0" y="202" width="1000" height="70" fill="#e6c0bc" />
-      <line x1="0" y1="202" x2="1000" y2="202" stroke="#c9958f" stroke-width="1.6" />
-      <line x1="0" y1="272" x2="1000" y2="272" stroke="#c9958f" stroke-width="1.6" />
-      <rect x="0" y="234" width="1000" height="6" fill="#ffffff" />
-      <rect x="176" y="446" width="824" height="52" fill="#e6c0bc" />
-      <line x1="176" y1="446" x2="1000" y2="446" stroke="#c9958f" stroke-width="1.6" />
-      <line x1="176" y1="498" x2="1000" y2="498" stroke="#c9958f" stroke-width="1.6" />
-      <line x1="176" y1="472" x2="1000" y2="472" stroke="#ffffff" stroke-width="3" />
-      <rect x="688" y="592" width="312" height="36" fill="#e6c0bc" />
-      <line x1="688" y1="592" x2="1000" y2="592" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="688" y1="628" x2="1000" y2="628" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="688" y1="610" x2="1000" y2="610" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
-      <rect x="576" y="494" width="30" height="228" fill="#e6c0bc" />
-      <line x1="576" y1="498" x2="576" y2="716" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="606" y1="498" x2="606" y2="720" stroke="#c9958f" stroke-width="1.4" />
-      <rect x="474" y="494" width="24" height="214" fill="#e6c0bc" />
-      <path d="M 476,522 L 450,522" fill="none" stroke="#e6c0bc" stroke-width="15" />
-      <path d="M 486,488 L 486,522 L 454,522" fill="none" stroke="#8e1e30" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M 464,515 L 452,522 L 464,529" fill="none" stroke="#8e1e30" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
-      <rect x="498" y="514" width="10" height="16" fill="#e6c0bc" />
-      <rect x="504" y="508" width="40" height="40" rx="8" fill="#175987" />
-      <text x="524" y="537" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="26" font-weight="700" fill="#ffffff">P</text>
-      <text x="524" y="574" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="20" font-weight="700" fill="#175987" stroke="#ffffff" stroke-width="5" paint-order="stroke">Bãi xe</text>
-      <rect x="728" y="126" width="32" height="622" fill="#e6c0bc" />
-      <line x1="728" y1="126" x2="728" y2="740" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="760" y1="126" x2="760" y2="744" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="744" y1="126" x2="744" y2="740" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
-      <rect x="724" y="276" width="40" height="156" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
-      <line x1="744" y1="276" x2="744" y2="432" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="10 9" />
-      <path d="M 718,268 L 724,276 L 764,276 L 770,268" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
-      <path d="M 718,440 L 724,432 L 764,432 L 770,440" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
-      <rect x="908" y="126" width="32" height="646" fill="#e6c0bc" />
-      <line x1="908" y1="126" x2="908" y2="764" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="940" y1="126" x2="940" y2="768" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="924" y1="126" x2="924" y2="764" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
-      <path d="M 909,374 Q 909,458 830,466 L 830,492 Q 931,484 931,374 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
-      <path d="M 904,398 Q 900,452 844,460" fill="none" stroke="#8e1e30" stroke-width="3.6" stroke-linecap="round" />
-      <path d="M 854,452 L 842,460 L 855,466" fill="none" stroke="#8e1e30" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
-      <rect x="904" y="276" width="40" height="156" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
-      <line x1="924" y1="276" x2="924" y2="432" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="10 9" />
-      <path d="M 898,268 L 904,276 L 944,276 L 950,268" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
-      <path d="M 898,440 L 904,432 L 944,432 L 950,440" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
-      <path d="M 192,664 L 1010,774" fill="none" stroke="#c9958f" stroke-width="43" stroke-linecap="round" />
-      <path d="M 192,664 L 1010,774" fill="none" stroke="#e6c0bc" stroke-width="40" stroke-linecap="round" />
-      <rect x="668" y="494" width="36" height="506" fill="#e6c0bc" />
-      <line x1="668" y1="498" x2="668" y2="1000" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="704" y1="498" x2="704" y2="1000" stroke="#c9958f" stroke-width="1.4" />
-      <line x1="686" y1="498" x2="686" y2="1000" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
-      <g>
-        <rect x="663" y="794" width="46" height="106" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.6" />
-        <line x1="686" y1="794" x2="686" y2="900" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="9 8" />
-        <path d="M 657,786 L 663,794 L 709,794 L 715,786" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
-        <path d="M 657,908 L 663,900 L 709,900 L 715,908" fill="none" stroke="#7d3b3b" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 0,286 L 1000,290 L 1000,414 L 252,406 C 214,406 206,442 204,492 L 196,596 C 194,650 214,680 264,690 L 1000,816 L 1000,906 L 0,746 Z" fill="#b7ddf0" />
+      <polygon points="262,732 342,746 284,1000 204,1000" fill="#b7ddf0" />
+      <text x="456" y="356" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="26" font-weight="700" font-style="italic" fill="#145374">Kênh Bến Nghé</text>
+      <text x="488" y="790" text-anchor="middle" transform="rotate(9.1 488 790)" font-family="'Be Vietnam Pro', sans-serif" font-size="25" font-weight="700" font-style="italic" fill="#145374">Kênh Tẻ</text>
+      <rect x="0" y="200" width="1000" height="68" fill="#e6c0bc" />
+      <line x1="0" y1="200" x2="1000" y2="200" stroke="#c9958f" stroke-width="1.6" />
+      <line x1="0" y1="268" x2="1000" y2="268" stroke="#c9958f" stroke-width="1.6" />
+      <rect x="0" y="231" width="1000" height="6" fill="#ffffff" />
+      <use href="#td-c-arrow-l" x="62" y="216" />
+      <use href="#td-c-arrow-r" x="62" y="252" />
+      <use href="#td-c-arrow-l" x="492" y="216" />
+      <use href="#td-c-arrow-r" x="492" y="252" />
+      <use href="#td-c-arrow-l" x="833" y="216" />
+      <use href="#td-c-arrow-r" x="833" y="252" />
+      <rect x="202" y="450" width="798" height="50" fill="#e6c0bc" />
+      <line x1="202" y1="450" x2="1000" y2="450" stroke="#c9958f" stroke-width="1.6" />
+      <line x1="202" y1="500" x2="1000" y2="500" stroke="#c9958f" stroke-width="1.6" />
+      <line x1="202" y1="475" x2="1000" y2="475" stroke="#ffffff" stroke-width="2.8" />
+      <use href="#td-c-arrow-l" x="342" y="462.5" />
+      <use href="#td-c-arrow-r" x="342" y="487.5" />
+      <use href="#td-c-arrow-l" x="606" y="462.5" />
+      <use href="#td-c-arrow-r" x="606" y="487.5" />
+      <rect x="668" y="636" width="332" height="36" fill="#e6c0bc" />
+      <line x1="668" y1="636" x2="1000" y2="636" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="668" y1="672" x2="1000" y2="672" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="668" y1="654" x2="1000" y2="654" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <g transform="translate(833, 645) scale(0.85)"><use href="#td-c-arrow-l" /></g>
+      <g transform="translate(833, 663) scale(0.85)"><use href="#td-c-arrow-r" /></g>
+      <rect x="732" y="126" width="32" height="528" fill="#e6c0bc" />
+      <line x1="732" y1="126" x2="732" y2="636" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="764" y1="126" x2="764" y2="636" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="748" y1="126" x2="748" y2="646" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <rect x="902" y="126" width="32" height="584" fill="#e6c0bc" />
+      <line x1="902" y1="126" x2="902" y2="710" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="934" y1="126" x2="934" y2="710" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="918" y1="126" x2="918" y2="706" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <rect x="580" y="498" width="30" height="220" fill="#e6c0bc" />
+      <line x1="580" y1="500" x2="580" y2="712" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="610" y1="500" x2="610" y2="716" stroke="#c9958f" stroke-width="1.4" />
+      <rect x="480" y="498" width="24" height="202" fill="#e6c0bc" />
+      <path d="M 482,522 L 456,522" fill="none" stroke="#e6c0bc" stroke-width="15" />
+      <path d="M 492,488 L 492,522 L 460,522" fill="none" stroke="#8e1e30" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 470,515 L 458,522 L 470,529" fill="none" stroke="#8e1e30" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="504" y="514" width="10" height="16" fill="#e6c0bc" />
+      <rect x="510" y="508" width="40" height="40" rx="8" fill="#175987" />
+      <text x="530" y="537" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="26" font-weight="700" fill="#ffffff">P</text>
+      <text x="530" y="574" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="20" font-weight="700" fill="#175987" stroke="#ffffff" stroke-width="5" paint-order="stroke">Bãi xe</text>
+      <path d="M 284,664 L 1010,782" fill="none" stroke="#c9958f" stroke-width="41" stroke-linecap="round" />
+      <path d="M 284,664 L 1010,782" fill="none" stroke="#e6c0bc" stroke-width="38" stroke-linecap="round" />
+      <g transform="translate(836, 753) rotate(9.1) scale(0.85)">
+        <use href="#td-c-arrow-l" x="0" y="-9" />
+        <use href="#td-c-arrow-r" x="0" y="9" />
       </g>
-      <g transform="rotate(6.2 192 460)">
-        <rect x="170" y="80" width="44" height="960" fill="#e6c0bc" />
-        <line x1="170" y1="80" x2="170" y2="1040" stroke="#c9958f" stroke-width="1.4" />
-        <line x1="214" y1="80" x2="214" y2="1040" stroke="#c9958f" stroke-width="1.4" />
-        <line x1="192" y1="80" x2="192" y2="1040" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="11 10" />
+      <rect x="660" y="498" width="36" height="502" fill="#e6c0bc" />
+      <line x1="660" y1="500" x2="660" y2="1000" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="696" y1="500" x2="696" y2="1000" stroke="#c9958f" stroke-width="1.4" />
+      <line x1="678" y1="500" x2="678" y2="1000" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+      <g transform="rotate(6.5 212 475)">
+        <rect x="190" y="80" width="44" height="960" fill="#e6c0bc" />
+        <line x1="190" y1="80" x2="190" y2="1040" stroke="#c9958f" stroke-width="1.4" />
+        <line x1="234" y1="80" x2="234" y2="1040" stroke="#c9958f" stroke-width="1.4" />
+        <line x1="212" y1="80" x2="212" y2="1040" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="11 10" />
       </g>
-      <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#7d3b3b" stroke-width="38" stroke-linecap="round" />
-      <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#e0b2ad" stroke-width="33" stroke-linecap="round" />
-      <path d="M 192,452 L 106,452 C 42,452 40,548 106,548 L 182,548" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
-      <path d="M 206,334 Q 222,262 282,256 L 282,230 Q 196,236 184,334 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
-      <path d="M 198,410 Q 214,458 274,464 L 274,490 Q 192,482 176,410 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
-      <g transform="rotate(6.2 192 460)">
-        <rect x="166" y="218" width="52" height="418" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.8" />
-        <line x1="192" y1="218" x2="192" y2="636" stroke="#ffffff" stroke-width="2.8" stroke-dasharray="11 10" />
-        <path d="M 159,210 L 166,218 L 218,218 L 225,210" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
-        <path d="M 159,644 L 166,636 L 218,636 L 225,644" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
+      <g fill="none" stroke-linecap="butt" stroke-linejoin="round">
+        <path d="M 200,574 L 116,574 C 42,574 42,475 116,475 L 240,475" stroke="#7d3b3b" stroke-width="37" />
+        <path d="M 200,574 L 116,574 C 42,574 42,475 116,475 L 240,475" stroke="#d5a09a" stroke-width="31.5" />
       </g>
-      <path d="M 200,420 Q 218,452 260,458" fill="none" stroke="#8e1e30" stroke-width="3.8" stroke-linecap="round" />
-      <path d="M 248,451 L 262,458 L 248,464" fill="none" stroke="#8e1e30" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+      <g fill="none" stroke="#8e1e30" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 158,466.5 L 122,466.5 M 130,462 L 121,466.5 L 130,471" />
+        <path d="M 122,483.5 L 158,483.5 M 150,479 L 159,483.5 L 150,488" />
+        <path d="M 158,565.5 L 122,565.5 M 130,561 L 121,565.5 L 130,570" />
+        <path d="M 122,582.5 L 158,582.5 M 150,578 L 159,582.5 L 150,587" />
+      </g>
+      <g fill="none" stroke="#7d3b3b" stroke-linecap="butt" stroke-linejoin="round">
+        <line x1="244" y1="194" x2="177" y2="782" stroke-width="49.6" />
+        <line x1="202" y1="574" x2="162" y2="574" stroke-width="37" />
+        <path d="M 104,252 Q 198,252 230,318" stroke-width="27.5" />
+        <path d="M 230,318 Q 254,252 344,252" stroke-width="27.5" />
+        <path d="M 294,458 Q 240,458 220,404" stroke-width="26" />
+        <path d="M 204,554 Q 230,492 294,492" stroke-width="26" />
+      </g>
+      <g fill="none" stroke="#d5a09a" stroke-linecap="butt" stroke-linejoin="round">
+        <line x1="244" y1="194" x2="177" y2="782" stroke-width="44" />
+        <line x1="202" y1="574" x2="161" y2="574" stroke-width="31.5" />
+        <path d="M 104,252 Q 198,252 230,318" stroke-width="22.5" />
+        <path d="M 230,318 Q 254,252 344,252" stroke-width="22.5" />
+        <path d="M 294,458 Q 240,458 220,404" stroke-width="21" />
+        <path d="M 204,554 Q 230,492 294,492" stroke-width="21" />
+      </g>
+      <line x1="244" y1="194" x2="177" y2="782" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="11 10" />
+      <path d="M 186,574 L 116,574 C 42,574 42,475 116,475 L 188,475" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
+      <g fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round">
+        <path d="M 215,184 L 221,191 M 267,197 L 274,190" />
+        <path d="M 147,787 L 154,779 M 200,785 L 207,793" />
+      </g>
+      <g transform="translate(188, 686) rotate(6.5)">
+        <use href="#td-c-arrow-d" x="-11" y="0" />
+        <use href="#td-c-arrow-u" x="11" y="0" />
+      </g>
+      <g fill="none" stroke="#8e1e30" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 140,254 Q 186,258 208,284" />
+        <path d="M 197,281 L 209,285 L 206,273" />
+        <path d="M 260,280 Q 280,256 318,252" />
+        <path d="M 308,247 L 319,252 L 309,258" />
+        <path d="M 278,457 Q 248,452 232,432" />
+        <path d="M 232,443 L 231,431 L 242,437" />
+        <path d="M 224,522 Q 242,495 278,492" />
+        <path d="M 268,487 L 279,492 L 269,498" />
+      </g>
+      <line x1="748" y1="194" x2="748" y2="618" stroke="#7d3b3b" stroke-width="41.6" stroke-linecap="butt" />
+      <line x1="748" y1="194" x2="748" y2="618" stroke="#d5a09a" stroke-width="36" stroke-linecap="butt" />
+      <line x1="748" y1="194" x2="748" y2="618" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="10 9" />
+      <path d="M 721,186 L 728,194 M 768,194 L 775,186 M 721,626 L 728,618 M 768,618 L 775,626" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
+      <use href="#td-c-arrow-d" x="739" y="556" />
+      <use href="#td-c-arrow-u" x="757" y="556" />
+      <g fill="none" stroke="#7d3b3b" stroke-linecap="butt" stroke-linejoin="round">
+        <line x1="918" y1="194" x2="918" y2="618" stroke-width="41.6" />
+        <path d="M 918,386 Q 918,475 818,475" stroke-width="29" />
+        <path d="M 918,386 Q 918,475 985,475" stroke-width="29" />
+      </g>
+      <g fill="none" stroke="#d5a09a" stroke-linecap="butt" stroke-linejoin="round">
+        <line x1="918" y1="194" x2="918" y2="618" stroke-width="36" />
+        <path d="M 918,386 Q 918,475 818,475" stroke-width="24" />
+        <path d="M 918,386 Q 918,475 985,475" stroke-width="24" />
+      </g>
+      <line x1="918" y1="194" x2="918" y2="618" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="10 9" />
+      <path d="M 891,186 L 898,194 M 938,194 L 945,186 M 891,626 L 898,618 M 938,618 L 945,626" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
+      <use href="#td-c-arrow-d" x="909" y="556" />
+      <use href="#td-c-arrow-u" x="927" y="556" />
+      <g fill="none" stroke="#8e1e30" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 894,438 Q 878,471 838,475" />
+        <path d="M 849,469 L 837,475 L 849,481" />
+        <path d="M 976,475 Q 948,471 934,438" />
+        <path d="M 933,450 L 934,438 L 943,446" />
+      </g>
+      <line x1="678" y1="752" x2="678" y2="870" stroke="#7d3b3b" stroke-width="43.6" stroke-linecap="butt" />
+      <line x1="678" y1="752" x2="678" y2="870" stroke="#d5a09a" stroke-width="38" stroke-linecap="butt" />
+      <line x1="678" y1="752" x2="678" y2="870" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="9 8" />
+      <path d="M 650,744 L 657,752 M 699,752 L 706,744 M 650,878 L 657,870 M 699,870 L 706,878" fill="none" stroke="#7d3b3b" stroke-width="2.8" stroke-linecap="round" />
+      <use href="#td-c-arrow-d" x="669" y="936" />
+      <use href="#td-c-arrow-u" x="687" y="936" />
       <g font-family="'Be Vietnam Pro', -apple-system, sans-serif" font-weight="700" fill="#2b1413" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round" paint-order="stroke">
-        <text x="108" y="164" text-anchor="middle" font-size="22.5">NGUYỄN</text>
-        <text x="108" y="191" text-anchor="middle" font-size="22.5">VĂN CỪ</text>
-        <text x="470" y="183" text-anchor="middle" font-size="27.5" letter-spacing="0.3">ĐẠI LỘ VÕ VĂN KIỆT</text>
-        <text x="744" y="164" text-anchor="middle" font-size="21">NGUYỄN</text>
-        <text x="744" y="190" text-anchor="middle" font-size="21">THÁI HỌC</text>
-        <text x="916" y="182" text-anchor="middle" font-size="21.5">CALMETTE</text>
-        <text x="96" y="340" text-anchor="middle" font-size="21.5" stroke="#e4f3fb" stroke-width="7">CẦU NGUYỄN</text>
-        <text x="96" y="368" text-anchor="middle" font-size="21.5" stroke="#e4f3fb" stroke-width="7">VĂN CỪ</text>
-        <text x="646" y="340" text-anchor="middle" font-size="22" stroke="#e4f3fb" stroke-width="7">CẦU</text>
-        <text x="646" y="368" text-anchor="middle" font-size="22" stroke="#e4f3fb" stroke-width="7">ÔNG LÃNH</text>
-        <text x="834" y="340" text-anchor="middle" font-size="21" stroke="#e4f3fb" stroke-width="7">CẦU</text>
-        <text x="834" y="368" text-anchor="middle" font-size="21" stroke="#e4f3fb" stroke-width="7">CALMETTE</text>
-        <text x="576" y="438" text-anchor="middle" font-size="29" letter-spacing="0.4">BẾN VÂN ĐỒN</text>
-        <text x="848" y="580" text-anchor="middle" font-size="25">HOÀNG DIỆU</text>
-        <text x="591" y="616" text-anchor="middle" transform="rotate(-90 591 616)" font-size="21">N. KHOÁI</text>
-        <text x="686" y="608" text-anchor="middle" transform="rotate(-90 686 608)" font-size="23">KHÁNH HỘI</text>
-        <text x="484" y="736" text-anchor="middle" transform="rotate(7.6 484 736)" font-size="25">TÔN THẤT THUYẾT</text>
-        <text x="842" y="852" text-anchor="middle" font-size="25">CẦU KÊNH TẺ</text>
-        <text x="842" y="882" text-anchor="middle" font-size="21" fill="#6b4540">(Hướng Q.7)</text>
-        <text x="138" y="924" text-anchor="middle" font-size="22">DƯƠNG BÁ TRẠC</text>
-        <text x="138" y="954" text-anchor="middle" font-size="20" fill="#6b4540">(Hướng Q.8)</text>
+        <text x="122" y="162" text-anchor="middle" font-size="22.5">NGUYỄN</text>
+        <text x="122" y="188" text-anchor="middle" font-size="22.5">VĂN CỪ</text>
+        <text x="488" y="181" text-anchor="middle" font-size="27.5" letter-spacing="0.3">ĐẠI LỘ VÕ VĂN KIỆT</text>
+        <text x="748" y="162" text-anchor="middle" font-size="20.5">NGUYỄN</text>
+        <text x="748" y="187" text-anchor="middle" font-size="20.5">THÁI HỌC</text>
+        <text x="916" y="180" text-anchor="middle" font-size="21">CALMETTE</text>
+        <text x="104" y="340" text-anchor="middle" font-size="21.5" stroke="#e4f3fb" stroke-width="7">CẦU NGUYỄN</text>
+        <text x="104" y="368" text-anchor="middle" font-size="21.5" stroke="#e4f3fb" stroke-width="7">VĂN CỪ</text>
+        <text x="652" y="340" text-anchor="middle" font-size="22" stroke="#e4f3fb" stroke-width="7">CẦU</text>
+        <text x="652" y="368" text-anchor="middle" font-size="22" stroke="#e4f3fb" stroke-width="7">ÔNG LÃNH</text>
+        <text x="833" y="338" text-anchor="middle" font-size="20.5" stroke="#e4f3fb" stroke-width="7">CẦU</text>
+        <text x="833" y="365" text-anchor="middle" font-size="20.5" stroke="#e4f3fb" stroke-width="7">CALMETTE</text>
+        <text x="580" y="440" text-anchor="middle" font-size="28.5" letter-spacing="0.4">BẾN VÂN ĐỒN</text>
+        <text x="833" y="624" text-anchor="middle" font-size="23.5">HOÀNG DIỆU</text>
+        <text x="595" y="612" text-anchor="middle" transform="rotate(-90 595 612)" font-size="21">N. KHOÁI</text>
+        <text x="678" y="592" text-anchor="middle" transform="rotate(-90 678 592)" font-size="22.5">KHÁNH HỘI</text>
+        <text x="456" y="698" text-anchor="middle" transform="rotate(9.1 456 698)" font-size="23.5">TÔN THẤT THUYẾT</text>
+        <text x="844" y="846" text-anchor="middle" font-size="24.5">CẦU KÊNH TẺ</text>
+        <text x="844" y="876" text-anchor="middle" font-size="20.5" fill="#6b4540">(Hướng Q.7)</text>
+        <text x="136" y="906" text-anchor="middle" font-size="22">DƯƠNG BÁ TRẠC</text>
+        <text x="136" y="936" text-anchor="middle" font-size="20" fill="#6b4540">(Hướng Q.8)</text>
       </g>
-      <rect x="360" y="498" width="90" height="42" rx="8" fill="#fae8eb" stroke="#8e1e30" stroke-width="3" />
-      <rect x="194" y="556" width="274" height="84" rx="12" fill="rgba(110, 20, 30, 0.16)" />
-      <rect x="190" y="552" width="274" height="84" rx="12" fill="#ffffff" stroke="#8e1e30" stroke-width="3.6" />
-      <text x="327" y="588" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="25" font-weight="700" fill="#8e1e30" letter-spacing="0.2">RIVERSIDE PALACE</text>
-      <text x="327" y="620" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="19.5" font-weight="700" fill="#3a201e">Sảnh Seine · Vào Hẻm 360</text>
-      <g transform="translate(414, 514)">
+      <rect x="374" y="500" width="88" height="40" rx="8" fill="#fae8eb" stroke="#8e1e30" stroke-width="3" />
+      <rect x="230" y="554" width="246" height="80" rx="12" fill="rgba(110, 20, 30, 0.16)" />
+      <rect x="226" y="550" width="246" height="80" rx="12" fill="#ffffff" stroke="#8e1e30" stroke-width="3.6" />
+      <text x="349" y="584" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="23" font-weight="700" fill="#8e1e30" letter-spacing="0.2">RIVERSIDE PALACE</text>
+      <text x="349" y="614" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="18.2" font-weight="700" fill="#3a201e">Sảnh Seine · Vào Hẻm 360</text>
+      <g transform="translate(426, 514)">
         <path d="M 0,0 C -19,-22 -28,-38 -28,-51 A 28,28 0 1,1 28,-51 C 28,-38 19,-22 0,0 Z" fill="#8e1e30" stroke="#ffffff" stroke-width="3.4" />
         <path d="M 0,-38 C -4.6,-44 -13,-44 -13,-35 C -13,-27 -4.6,-21 0,-17 C 4.6,-21 13,-27 13,-35 C 13,-44 4.6,-44 0,-38 Z" fill="#ffffff" />
       </g>

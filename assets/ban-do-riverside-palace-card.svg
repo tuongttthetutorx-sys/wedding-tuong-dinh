@@ -34,9 +34,8 @@
   <rect x="18" y="114" width="964" height="868" rx="18" ry="18" fill="#ffffff" />
 
   <g clip-path="url(#map-frame-clip)">
-    <!-- Waterways -->
-    <polygon points="0,382 1000,388 1000,498 0,486" fill="#b7ddf0" />
-    <polygon points="0,664 1000,828 1000,906 0,742" fill="#b7ddf0" />
+    <!-- Waterways (True Saigon geography: Kênh Bến Nghé merges into Kênh Tẻ west of Cầu Nguyễn Văn Cừ!) -->
+    <path d="M 0,382 L 1000,388 L 1000,498 L 252,490 C 224,490 218,522 216,568 L 210,636 C 208,668 226,684 268,694 L 1000,828 L 1000,906 L 0,742 Z" fill="#b7ddf0" />
     <polygon points="274,772 344,784 282,1000 212,1000" fill="#b7ddf0" />
 
     <!-- Waterway Labels -->
@@ -128,76 +127,108 @@
     <use href="#arrow-u" x="706" y="608" />
     <use href="#arrow-d" x="694" y="608" />
     <g>
-      <rect x="654" y="758" width="40" height="72" fill="#d9a8a3" stroke="#8a4444" stroke-width="2" />
-      <line x1="674" y1="758" x2="674" y2="830" stroke="#ffffff" stroke-width="2" stroke-dasharray="8 7" />
-      <path d="M 650,752 L 654,758 L 690,758 L 694,752" fill="none" stroke="#8a4444" stroke-width="2" stroke-linecap="round" />
-      <path d="M 650,836 L 654,830 L 690,830 L 694,836" fill="none" stroke="#8a4444" stroke-width="2" stroke-linecap="round" />
+      <line x1="674" y1="758" x2="674" y2="862" stroke="#7d3b3b" stroke-width="41" stroke-linecap="butt" />
+      <line x1="674" y1="758" x2="674" y2="862" stroke="#d5a09a" stroke-width="36" stroke-linecap="butt" />
+      <line x1="674" y1="758" x2="674" y2="862" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="8 7" />
+      <path d="M 649,751 L 655,758 M 693,758 L 699,751 M 649,869 L 655,862 M 693,862 L 699,869" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
     </g>
 
-    <!-- 9. NGUYỄN THÁI HỌC & CẦU ÔNG LÃNH -->
-    <rect x="760" y="114" width="32" height="580" fill="#e6c0bc" />
-    <line x1="760" y1="114" x2="760" y2="694" stroke="#c9958f" stroke-width="1.2" />
-    <line x1="792" y1="114" x2="792" y2="694" stroke="#c9958f" stroke-width="1.2" />
-    <line x1="776" y1="114" x2="776" y2="694" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
+    <!-- 9. NGUYỄN THÁI HỌC & CẦU ÔNG LÃNH (Spans OVER Võ Văn Kiệt, Kênh Bến Nghé & Bến Vân Đồn -> lands at Hoàng Diệu) -->
+    <rect x="760" y="114" width="32" height="542" fill="#e6c0bc" />
+    <line x1="760" y1="114" x2="760" y2="638" stroke="#c9958f" stroke-width="1.2" />
+    <line x1="792" y1="114" x2="792" y2="638" stroke="#c9958f" stroke-width="1.2" />
+    <line x1="776" y1="114" x2="776" y2="650" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
     <use href="#arrow-u" x="783" y="228" />
     <use href="#arrow-d" x="769" y="228" />
-    <rect x="756" y="376" width="40" height="142" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
-    <line x1="776" y1="376" x2="776" y2="518" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
-    <path d="M 751,370 L 756,376 L 796,376 L 801,370" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
-    <path d="M 751,524 L 756,518 L 796,518 L 801,524" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="776" y1="296" x2="776" y2="624" stroke="#7d3b3b" stroke-width="40.4" stroke-linecap="butt" />
+    <line x1="776" y1="296" x2="776" y2="624" stroke="#d5a09a" stroke-width="35.6" stroke-linecap="butt" />
+    <line x1="776" y1="296" x2="776" y2="624" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
+    <path d="M 751,289 L 757,296 M 795,296 L 801,289 M 751,631 L 757,624 M 795,624 L 801,631" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
 
-    <!-- 10. CALMETTE & CẦU CALMETTE + Y-RAMPS -->
-    <rect x="884" y="114" width="32" height="580" fill="#e6c0bc" />
-    <line x1="884" y1="114" x2="884" y2="694" stroke="#c9958f" stroke-width="1.2" />
-    <line x1="916" y1="114" x2="916" y2="694" stroke="#c9958f" stroke-width="1.2" />
-    <line x1="900" y1="114" x2="900" y2="694" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
-    <path d="M 885,432 Q 885,522 814,528 L 814,550 Q 906,544 906,432 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="1.8" />
-    <path d="M 915,432 Q 915,522 962,528 L 962,550 Q 894,544 894,432 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="1.8" />
-    <path d="M 880,455 Q 875,515 824,522" fill="none" stroke="#781822" stroke-width="2.2" stroke-linecap="round" />
-    <path d="M 831,517 L 823,522 L 832,526" fill="none" stroke="#781822" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M 920,455 Q 925,515 954,522" fill="none" stroke="#781822" stroke-width="2.2" stroke-linecap="round" />
-    <path d="M 947,517 L 955,522 L 947,526" fill="none" stroke="#781822" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-    <rect x="880" y="376" width="40" height="142" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.2" />
-    <line x1="900" y1="376" x2="900" y2="518" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
-    <path d="M 875,370 L 880,376 L 920,376 L 925,370" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
-    <path d="M 875,524 L 880,518 L 920,518 L 925,524" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
+    <!-- 10. CALMETTE & CẦU CALMETTE + SEAMLESS Y-RAMPS (Spans OVER Võ Văn Kiệt, Kênh Bến Nghé & Bến Vân Đồn -> Hoàng Diệu) -->
+    <rect x="884" y="114" width="32" height="590" fill="#e6c0bc" />
+    <line x1="884" y1="114" x2="884" y2="704" stroke="#c9958f" stroke-width="1.2" />
+    <line x1="916" y1="114" x2="916" y2="704" stroke="#c9958f" stroke-width="1.2" />
+    <line x1="900" y1="114" x2="900" y2="700" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
+    <g fill="none" stroke="#7d3b3b" stroke-linecap="butt" stroke-linejoin="round">
+      <line x1="900" y1="296" x2="900" y2="624" stroke-width="40.4" />
+      <path d="M 900,458 Q 900,534 814,534" stroke-width="24.5" />
+      <path d="M 900,458 Q 900,534 974,534" stroke-width="24.5" />
+    </g>
+    <g fill="none" stroke="#d5a09a" stroke-linecap="butt" stroke-linejoin="round">
+      <line x1="900" y1="296" x2="900" y2="624" stroke-width="35.6" />
+      <path d="M 900,458 Q 900,534 814,534" stroke-width="20" />
+      <path d="M 900,458 Q 900,534 974,534" stroke-width="20" />
+    </g>
+    <line x1="900" y1="296" x2="900" y2="624" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="9 8" />
+    <path d="M 875,289 L 881,296 M 919,296 L 925,289 M 875,631 L 881,624 M 919,624 L 925,631" fill="none" stroke="#7d3b3b" stroke-width="2.2" stroke-linecap="round" />
+    <g fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 880,502 Q 866,530 828,534" />
+      <path d="M 836,529 L 827,534 L 836,539" />
+      <path d="M 966,534 Q 930,530 916,500" />
+      <path d="M 915,510 L 916,500 L 924,507" />
+    </g>
 
-    <!-- 11. CẦU NGUYỄN VĂN CỪ -> DƯƠNG BÁ TRẠC (Sloped Artery + U-Turn Loop) -->
+    <!-- 11. CẦU NGUYỄN VĂN CỪ -> DƯƠNG BÁ TRẠC (Sloped Artery + Seamless West Water Loop + All 4 Ramps) -->
     <g transform="rotate(6.2 225 500)">
       <rect x="206" y="100" width="42" height="920" fill="#e6c0bc" />
       <line x1="206" y1="100" x2="206" y2="1020" stroke="#c9958f" stroke-width="1.2" />
       <line x1="248" y1="100" x2="248" y2="1020" stroke="#c9958f" stroke-width="1.2" />
       <line x1="227" y1="100" x2="227" y2="1020" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="10 9" />
-    </g>
-    <!-- U-Turn Roundabout Loop West of Cầu Nguyễn Văn Cừ -->
-    <path d="M 225,512 L 136,512 C 62,512 58,610 136,610 L 222,610" fill="none" stroke="#7d3b3b" stroke-width="40" stroke-linecap="round" />
-    <path d="M 225,512 L 136,512 C 62,512 58,610 136,610 L 222,610" fill="none" stroke="#e0b2ad" stroke-width="35" stroke-linecap="round" />
-    <path d="M 225,512 L 136,512 C 62,512 58,610 136,610 L 222,610" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
-    <path d="M 155,512 L 128,512" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" />
-    <path d="M 134,507.5 L 126,512 L 134,516.5" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M 126,610 L 160,610" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" />
-    <path d="M 154,605.5 L 162,610 L 154,614.5" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-
-    <!-- Eastbound Flyover Ramps off Cầu Nguyễn Văn Cừ -->
-    <path d="M 232,442 Q 246,356 306,350 L 306,328 Q 222,334 210,442 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="1.8" />
-    <path d="M 226,476 Q 238,522 288,528 L 288,548 Q 222,542 204,476 Z" fill="#d5a09a" stroke="#7d3b3b" stroke-width="1.8" />
-
-    <!-- Main Sloped Bridge Deck -->
-    <g transform="rotate(6.2 225 500)">
-      <rect x="202" y="250" width="50" height="512" fill="#d5a09a" stroke="#7d3b3b" stroke-width="2.4" />
-      <line x1="227" y1="250" x2="227" y2="762" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
-      <path d="M 196,244 L 202,250 L 252,250 L 258,244" fill="none" stroke="#7d3b3b" stroke-width="2.4" stroke-linecap="round" />
-      <path d="M 196,768 L 202,762 L 252,762 L 258,768" fill="none" stroke="#7d3b3b" stroke-width="2.4" stroke-linecap="round" />
       <use href="#arrow-u" x="237" y="210" />
       <use href="#arrow-d" x="217" y="210" />
-      <use href="#arrow-d" x="216" y="704" />
-      <use href="#arrow-u" x="238" y="704" />
     </g>
 
-    <path d="M 238,392 Q 254,352 292,344" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" />
-    <path d="M 284,340 L 293,344 L 285,349" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M 224,492 Q 242,520 278,524" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" />
-    <path d="M 271,519 L 280,524 L 270,528" fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- West 2-WAY Loop OVER THE WATER:
+         - TOP leg (y=534) passes UNDER Cầu Nguyễn Văn Cừ (dưới dạ cầu!) straight into Bến Vân Đồn
+         - BOTTOM leg (y=616) connects seamlessly AT GRADE onto the west side of Cầu Nguyễn Văn Cừ -->
+    <g fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <path d="M 212,616 L 134,616 C 64,616 64,534 134,534 L 248,534" stroke="#7d3b3b" stroke-width="33" />
+      <path d="M 212,616 L 134,616 C 64,616 64,534 134,534 L 248,534" stroke="#d5a09a" stroke-width="28" />
+    </g>
+    <g fill="none" stroke="#781822" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Top leg (underpass): North lane <-, South lane -> -->
+      <path d="M 168,526.5 L 138,526.5 M 144,523 L 137,526.5 L 144,530" />
+      <path d="M 138,541.5 L 168,541.5 M 162,538 L 169,541.5 L 162,545" />
+      <!-- Bottom leg (at-grade join): North lane <-, South lane -> -->
+      <path d="M 168,608.5 L 138,608.5 M 144,605 L 137,608.5 L 144,612" />
+      <path d="M 138,623.5 L 168,623.5 M 162,620 L 169,623.5 L 162,627" />
+    </g>
+
+    <!-- Main Sloped Bridge Deck + At-grade Bottom Loop Mouth + ALL 4 Y-Ramps -->
+    <g fill="none" stroke="#7d3b3b" stroke-linecap="butt" stroke-linejoin="round">
+      <line x1="248" y1="294" x2="195" y2="780" stroke-width="46" />
+      <!-- Seamless AT-GRADE mouth connector for Bottom leg ONLY (Top leg passes cleanly UNDER bridge railing!) -->
+      <line x1="214" y1="616" x2="174" y2="616" stroke-width="33" />
+      <path d="M 122,350 Q 208,350 236,412" stroke-width="24.5" />
+      <path d="M 236,412 Q 258,350 334,350" stroke-width="24.5" />
+      <path d="M 294,520 Q 244,520 227,472" stroke-width="23.5" />
+      <path d="M 214,598 Q 232,548 294,548" stroke-width="23.5" />
+    </g>
+    <g fill="none" stroke="#d5a09a" stroke-linecap="butt" stroke-linejoin="round">
+      <line x1="248" y1="294" x2="195" y2="780" stroke-width="41" />
+      <line x1="214" y1="616" x2="173" y2="616" stroke-width="28" />
+      <path d="M 122,350 Q 208,350 236,412" stroke-width="20" />
+      <path d="M 236,412 Q 258,350 334,350" stroke-width="20" />
+      <path d="M 294,520 Q 244,520 227,472" stroke-width="19" />
+      <path d="M 214,598 Q 232,548 294,548" stroke-width="19" />
+    </g>
+    <line x1="248" y1="294" x2="195" y2="780" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="10 9" />
+    <path d="M 198,616 L 134,616 C 64,616 64,534 134,534 L 200,534" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="9 8" />
+    <g fill="none" stroke="#7d3b3b" stroke-width="2.4" stroke-linecap="round">
+      <path d="M 221,285 L 227,292 M 269,296 L 276,290" />
+      <path d="M 167,784 L 174,778 M 216,782 L 222,789" />
+    </g>
+    <g fill="none" stroke="#781822" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 154,352 Q 196,356 218,382" />
+      <path d="M 209,379 L 219,383 L 216,373" />
+      <path d="M 262,378 Q 278,354 312,350" />
+      <path d="M 304,346 L 313,350 L 304,355" />
+      <path d="M 278,519 Q 250,515 236,496" />
+      <path d="M 236,505 L 235,495 L 244,500" />
+      <path d="M 232,574 Q 248,551 280,548" />
+      <path d="M 272,544 L 281,548 L 272,553" />
+    </g>
 
     <!-- 12. TRAFFIC LIGHT ICONS (Positioned clearly at corners so zero text collision) -->
     <use href="#traffic-light" x="236" y="198" />
@@ -215,7 +246,7 @@
       <text x="126" y="294" text-anchor="middle" font-size="17.5">ĐẠI LỘ VÕ VĂN KIỆT</text>
       <text x="524" y="294" text-anchor="middle" font-size="19.5">ĐẠI LỘ VÕ VĂN KIỆT</text>
       <text x="562" y="503" text-anchor="middle" font-size="22" letter-spacing="0.4">BẾN VÂN ĐỒN</text>
-      <text x="826" y="630" text-anchor="middle" font-size="18.5">HOÀNG DIỆU</text>
+      <text x="838" y="626" text-anchor="middle" font-size="16.5">HOÀNG DIỆU</text>
       <!-- Positioned cleanly along south road right of Riverside Palace box -->
       <text x="518" y="707" text-anchor="middle" transform="rotate(9.3 518 707)" font-size="18">TÔN THẤT THUYẾT</text>
 
@@ -223,11 +254,11 @@
       <text x="434" y="622" text-anchor="middle" transform="rotate(-90 434 622)" font-size="14.2">Hẻm 360</text>
       <text x="556" y="624" text-anchor="middle" transform="rotate(-90 556 624)" font-size="15.8">NGUYỄN KHOÁI</text>
       <text x="653" y="612" text-anchor="middle" transform="rotate(-90 653 612)" font-size="16.5">KHÁNH HỘI</text>
-      <text x="678" y="794" text-anchor="middle" transform="rotate(-90 678 794)" font-size="16">CẦU KÊNH TẺ</text>
-      <text x="647" y="896" text-anchor="middle" transform="rotate(-90 647 896)" font-size="15.8">NGUYỄN HỮU THỌ</text>
+      <text x="708" y="810" text-anchor="middle" transform="rotate(-90 708 810)" font-size="15.5">CẦU KÊNH TẺ</text>
+      <text x="647" y="902" text-anchor="middle" transform="rotate(-90 647 902)" font-size="15">NGUYỄN HỮU THỌ</text>
 
-      <text x="275" y="238" text-anchor="middle" transform="rotate(-83.8 275 238)" font-size="16.5">NGUYỄN VĂN CỪ</text>
-      <text x="190" y="426" text-anchor="middle" transform="rotate(-83.8 190 426)" font-size="16.5">CẦU NGUYỄN VĂN CỪ</text>
+      <text x="278" y="232" text-anchor="middle" transform="rotate(-83.8 278 232)" font-size="16">NGUYỄN VĂN CỪ</text>
+      <text x="184" y="435" text-anchor="middle" transform="rotate(-83.8 184 435)" font-size="13.5">CẦU NGUYỄN VĂN CỪ</text>
       <text x="178" y="882" text-anchor="middle" transform="rotate(-83.8 178 882)" font-size="17">DƯƠNG BÁ TRẠC</text>
 
       <text x="747" y="236" text-anchor="middle" transform="rotate(-90 747 236)" font-size="17">NGUYỄN THÁI HỌC</text>
